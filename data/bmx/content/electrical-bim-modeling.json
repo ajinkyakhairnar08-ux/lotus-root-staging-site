@@ -1,0 +1,258 @@
+{
+  "meta": {
+    "title": "Electrical BIM Modeling Services UK | Revit Electrical",
+    "description": "Electrical BIM modeling for UK projects: containment, lighting, power and distribution modelled in Revit and coordinated with other services. Get a quote.",
+    "keywords": [
+      "Electrical Modeling",
+      "electrical BIM modeling UK",
+      "Revit electrical modeling",
+      "electrical containment modelling"
+    ]
+  },
+  "spec": {
+    "primary": "Electrical Modeling",
+    "secondary": [
+      "electrical BIM modeling UK",
+      "Revit electrical modeling",
+      "electrical containment modelling"
+    ],
+    "h1": "Electrical BIM Modeling Services for UK Projects",
+    "words": "1,021"
+  },
+  "hero": {
+    "h1": "Electrical BIM Modeling Services for UK Projects",
+    "sub": "",
+    "leads": [
+      "Electrical BIM modeling creates 3D models of a building's electrical systems, including containment, cable routes, distribution boards, lighting, small power and fire alarm and data infrastructure. Modeling electrical systems in BIM allows them to be coordinated with other services, quantified accurately and documented consistently. The Lotus Roots provides electrical modeling for UK consultants, contractors and developers."
+    ],
+    "ctas": []
+  },
+  "sections": [
+    {
+      "title": "What Is Electrical BIM Modeling?",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Electrical BIM modeling represents power, lighting and communications systems as intelligent objects within a 3D model. Containment routes, switchgear, distribution boards, luminaires, sockets and devices carry data such as circuit references, ratings, locations and manufacturer information."
+        },
+        {
+          "t": "p",
+          "text": "Because electrical services are often installed after other trades have claimed their space, they are especially vulnerable to late clashes. Modelling containment and equipment early gives electrical designers and contractors a protected route and prevents conflicts with ductwork, pipework and structure."
+        }
+      ]
+    },
+    {
+      "title": "Why Electrical Modeling Matters on UK Projects",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Electrical systems on UK projects are evolving quickly. Additional demand for EV charging under Approved Document Part S, rooftop solar, battery storage and electric heating adds containment, switchgear and metering that must be planned alongside everything else. Meeting BS 7671 requirements for installation, separation and access is much easier when the design is coordinated in 3D."
+        },
+        {
+          "t": "p",
+          "text": "Accurate electrical models help teams to:"
+        },
+        {
+          "t": "list",
+          "items": [
+            "Secure containment routes before other services take the space",
+            "Coordinate switchrooms, risers and distribution boards with structure and architecture",
+            "Check access and working clearances around electrical equipment",
+            "Produce reliable containment quantities for tender and procurement",
+            "Reduce site clashes and last-minute rerouting"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Our Electrical Modeling Services",
+      "blocks": [
+        {
+          "t": "cards",
+          "items": [
+            {
+              "title": "Containment and cable management",
+              "text": "Cable tray, basket, trunking, conduit and ladder rack, modelled with supports allowances, fittings and segregation between power, data and fire systems."
+            },
+            {
+              "title": "Power distribution",
+              "text": "Main switchrooms, LV distribution boards, busbar, rising mains, transformers and generators, with clearances for operation and maintenance."
+            },
+            {
+              "title": "Lighting and small power",
+              "text": "Luminaires, emergency lighting, sockets, containment drops and controls, coordinated with ceiling grids and other services."
+            },
+            {
+              "title": "Fire alarm, security and data",
+              "text": "Detection and alarm devices, access control, CCTV and structured cabling infrastructure, including containment routes and cabinet locations."
+            },
+            {
+              "title": "Renewables and EV infrastructure",
+              "text": "Solar PV, battery storage, EV charging equipment and associated metering and distribution."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "How We Deliver Electrical BIM Models",
+      "blocks": [
+        {
+          "t": "steps",
+          "items": [
+            {
+              "title": "Information review",
+              "text": "We review electrical layouts, schematics, schedules and the architectural and structural models."
+            },
+            {
+              "title": "Standards and set-up",
+              "text": "We agree naming, circuit referencing, levels of detail and shared coordinates."
+            },
+            {
+              "title": "Modeling",
+              "text": "We build containment, equipment and devices to the agreed level of information need."
+            },
+            {
+              "title": "Coordination",
+              "text": "We test the electrical model against mechanical, public health, fire and structural models and agree resolutions."
+            },
+            {
+              "title": "Drawings and schedules",
+              "text": "We issue plans, sections, schedules and containment quantities generated directly from the model."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Electrical Model Content by Project Stage",
+      "blocks": [
+        {
+          "t": "table",
+          "head": [
+            "Project Stage",
+            "Electrical Model Content"
+          ],
+          "rows": [
+            [
+              "Concept and feasibility",
+              "Switchrooms, risers, main containment routes and indicative plant space"
+            ],
+            [
+              "Spatial coordination",
+              "Primary containment, distribution equipment and key lighting zones"
+            ],
+            [
+              "Technical design",
+              "Fully routed containment, boards, devices and fixtures with sizes and references"
+            ],
+            [
+              "Construction",
+              "Installation-level detail, supports allowances and builder's work openings"
+            ],
+            [
+              "Handover",
+              "As-built layout and asset data for facilities management"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Standards We Work To",
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "BS 7671 (Requirements for Electrical Installations) considerations for access, separation and routing",
+            "BS EN 61439 for low voltage switchgear and controlgear assemblies where equipment detail is modelled",
+            "BS 5839-1 for fire detection and alarm layouts and BS 5266-1 for emergency lighting layouts",
+            "BS EN ISO 19650 for information management and model delivery"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Common Electrical Coordination Challenges",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Electrical systems are often the last to be coordinated, which is why they are so often the first to be rerouted on site. Typical problems include:"
+        },
+        {
+          "t": "list",
+          "items": [
+            "Cable tray and basket routes blocked by ductwork or structural beams",
+            "Switchrooms and risers that are too small for the equipment, cable bend radii or working clearances",
+            "Containment drops that conflict with ceiling grids, partitions or lighting layouts",
+            "Insufficient separation between power, data and fire alarm circuits",
+            "Late additions such as EV charging, solar PV and battery storage that need new routes and plant space"
+          ]
+        },
+        {
+          "t": "p",
+          "text": "Modeling these elements early gives electrical designers a protected route and gives the wider team a clearer picture of what space is genuinely available."
+        }
+      ]
+    },
+    {
+      "title": "Electrical Modeling for Retrofit and Refurbishment",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Refurbishment projects bring their own challenges, as existing containment, boards and cabling are often poorly documented. We can build electrical models from surveys, point cloud data, existing drawings and site photographs, so that new equipment and routes can be planned around what is already there. This reduces surprises during strip-out and helps contractors plan phased works with confidence."
+        }
+      ]
+    },
+    {
+      "title": "Electrical Models That Support Handover",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Well-structured electrical models do more than help during design. When circuits, boards and equipment are tagged consistently, the same data can support commissioning, operation and maintenance manuals. Facilities teams then receive a clear record of what was installed and where, ready to use from the first day of operation."
+        }
+      ]
+    },
+    {
+      "title": "Why Choose The Lotus Roots for Electrical Modeling",
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "Models built by teams who understand electrical design, containment practice and site installation",
+            "Clean parameter structures that support schedules, circuits and handover data",
+            "Coordination-ready models that fit into your federated environment",
+            "Flexible capacity for design consultants, contractors and subcontractors"
+          ]
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What does electrical BIM modeling include?",
+      "a": "It includes 3D modeling of containment, distribution equipment, lighting, small power and communications systems, along with the coordination, drawings and schedules produced from the model."
+    },
+    {
+      "q": "Can you model cable tray and containment from 2D drawings?",
+      "a": "Yes. We build containment and equipment models from 2D CAD, PDFs and schematics, and coordinate routes with other services."
+    },
+    {
+      "q": "Does electrical BIM modeling reduce site clashes?",
+      "a": "Yes. Modelling containment and equipment early, and coordinating it with other services, helps resolve conflicts in the model rather than during installation."
+    },
+    {
+      "q": "Do you include lighting and small power?",
+      "a": "Yes. We model luminaires, emergency lighting, sockets, controls and associated containment as part of the electrical scope."
+    },
+    {
+      "q": "Can you provide containment quantities?",
+      "a": "Yes. Quantities for tray, basket, trunking and fittings can be scheduled directly from the model to support tender and procurement."
+    }
+  ],
+  "cta": {
+    "title": "Get an Electrical Modeling Quote",
+    "text": "Send us your electrical drawings, schematics and project programme. The Lotus Roots will review the information and provide a clear scope and price. Contact us to get started.",
+    "buttons": []
+  }
+}

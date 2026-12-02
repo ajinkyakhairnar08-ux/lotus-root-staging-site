@@ -1,0 +1,233 @@
+{
+  "meta": {
+    "title": "BIM Coordination Services & Clash Detection UK",
+    "description": "MEP BIM coordination and clash detection for UK projects. Resolve service clashes before site with structured Navisworks coordination. Request a quote.",
+    "keywords": [
+      "BIM Coordination Services",
+      "MEP BIM Coordination",
+      "Clash Detection",
+      "BIM clash detection UK"
+    ]
+  },
+  "spec": {
+    "primary": "BIM Coordination Services",
+    "secondary": [
+      "MEP BIM Coordination",
+      "Clash Detection",
+      "BIM clash detection UK"
+    ],
+    "h1": "BIM Coordination Services and Clash Detection for UK Projects",
+    "words": "1,023"
+  },
+  "hero": {
+    "h1": "BIM Coordination Services and Clash Detection for UK Projects",
+    "sub": "",
+    "leads": [
+      "BIM coordination is the process of combining architectural, structural and MEP models into one federated model, then running clash detection to find and resolve conflicts before construction. Done well, it removes service clashes, protects ceiling heights and maintenance access, and prevents costly rework on site. The Lotus Roots provides MEP BIM coordination and clash detection for UK projects."
+    ],
+    "ctas": []
+  },
+  "sections": [
+    {
+      "title": "What Is BIM Coordination?",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "BIM coordination brings every discipline's model into a shared environment so the team can see how the design fits together. Instead of discovering that a main duct runs through a beam on the day it is installed, the conflict is found in the model, discussed at a coordination meeting and resolved on screen."
+        },
+        {
+          "t": "p",
+          "text": "MEP BIM coordination focuses on mechanical, electrical, plumbing and fire protection systems, which compete for the same ceiling voids, risers, plant rooms and wall openings. It is the stage where design intent becomes buildable reality."
+        }
+      ]
+    },
+    {
+      "title": "What Is Clash Detection?",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Clash detection is the automated comparison of model elements to find where they occupy the same space or breach agreed clearances. Specialist software such as Autodesk Navisworks tests one set of elements against another and produces a list of clashes that the team can review, assign and close."
+        },
+        {
+          "t": "p",
+          "text": "There are three main types of clash:"
+        },
+        {
+          "t": "list",
+          "items": [
+            "Hard clashes: two elements physically intersect, for example a duct passing through a structural beam.",
+            "Soft clashes (clearance clashes): an element intrudes into a required clearance zone, such as maintenance access to a valve or a fan coil unit.",
+            "Workflow or 4D clashes: conflicts in sequence or timing, such as plant being installed before the route to get it into position is complete."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Why UK Projects Need MEP BIM Coordination",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "UK project teams face tight programmes, reduced ceiling zones and growing plant requirements driven by Building Regulations and net zero ambitions. Every clash discovered on site costs time, labour and materials. Finding the same clash in the model costs a fraction of that, and the earlier it is found, the cheaper it is to fix."
+        },
+        {
+          "t": "p",
+          "text": "Coordinated models also support better design decisions. Contractors can agree service routes, designers can confirm that systems perform as intended, and clients gain confidence that the information they are paying for will work in practice."
+        }
+      ]
+    },
+    {
+      "title": "Our BIM Coordination Process",
+      "blocks": [
+        {
+          "t": "steps",
+          "items": [
+            {
+              "title": "Model intake and audit",
+              "text": "We check each discipline model for correct origin, units, levels, naming and level of information need before it joins the federated model."
+            },
+            {
+              "title": "Coordination rules",
+              "text": "We agree clash tests, tolerances and clearance zones with the project team, for example ceiling void allowances, access zones and fire-rated penetrations."
+            },
+            {
+              "title": "Clash detection runs",
+              "text": "We run structured tests between disciplines and group results so teams see root causes rather than thousands of duplicate items."
+            },
+            {
+              "title": "Issue management",
+              "text": "Each clash is logged with a viewpoint, owner, status and proposed resolution, and tracked through to closure on your common data environment."
+            },
+            {
+              "title": "Coordination meetings",
+              "text": "We prepare for, and support, coordination meetings with clear reports and marked-up views."
+            },
+            {
+              "title": "Sign-off models",
+              "text": "When clashes are resolved, we issue a coordinated model and drawings ready for construction or fabrication."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "MEP Coordination Services We Provide",
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "Federated model setup in Navisworks, including search sets and clash templates",
+            "Spatial coordination of HVAC, electrical, public health and fire protection services",
+            "Clearance and maintenance access checks",
+            "Builder's work and penetration coordination for slabs, walls and risers",
+            "Coordinated services drawings and sections",
+            "Clash reports, dashboards and issue tracking",
+            "Support for design team, main contractor and specialist subcontractor coordination"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Benefits of Clash Detection and Coordination",
+      "blocks": [
+        {
+          "t": "table",
+          "head": [
+            "Without Coordination",
+            "With BIM Coordination"
+          ],
+          "rows": [
+            [
+              "Clashes found during installation",
+              "Clashes found and resolved in the model"
+            ],
+            [
+              "Late RFIs and variation claims",
+              "Fewer RFIs and clearer responsibility"
+            ],
+            [
+              "Reworked ductwork, pipework and containment",
+              "Right-first-time installation"
+            ],
+            [
+              "Restricted maintenance access discovered at handover",
+              "Access and clearances checked at design stage"
+            ],
+            [
+              "Programme delays from site conflicts",
+              "More predictable programme and sequencing"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Who We Work With",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "We support MEP consultants, main contractors, mechanical and electrical subcontractors, developers and BIM managers. We can run coordination for the whole project, take responsibility for a single discipline, or provide additional capacity to your existing BIM team."
+        }
+      ]
+    },
+    {
+      "title": "Common Coordination Challenges We Resolve",
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "Shallow ceiling voids where ductwork, sprinkler pipework, lighting and containment all compete for the same zone",
+            "Plant rooms with limited access routes for installation and future replacement",
+            "Late design changes from architects or structural engineers that disrupt agreed service routes",
+            "Fire-rated penetrations through walls and floors that must be located and sized before construction",
+            "Multiple subcontractor models built to different standards, origins and levels of detail"
+          ]
+        },
+        {
+          "t": "p",
+          "text": "Each issue is flagged early with a clear owner and a proposed fix, so decisions are made at the coordination meeting rather than on site."
+        }
+      ]
+    },
+    {
+      "title": "Why Choose The Lotus Roots for BIM Coordination",
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "Coordinators with MEP backgrounds who understand what is practical to install",
+            "Clash reports built for decision-making, not data dumps",
+            "Information management aligned with BS EN ISO 19650 and your common data environment",
+            "Responsive turnaround that fits weekly coordination cycles"
+          ]
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What is clash detection in BIM?",
+      "a": "Clash detection is the process of testing a federated BIM model to find where elements from different disciplines conflict, either by physically intersecting or by breaching required clearances, so they can be resolved before construction."
+    },
+    {
+      "q": "What is the difference between BIM coordination and clash detection?",
+      "a": "Clash detection is one task within BIM coordination. Coordination also covers model audits, clearance rules, issue management, meetings and the issue of a coordinated, sign-off model."
+    },
+    {
+      "q": "Which software do you use for clash detection?",
+      "a": "We use Autodesk Navisworks for federated model review and clash detection, with models authored in Revit and other IFC-compatible tools."
+    },
+    {
+      "q": "When should BIM coordination start?",
+      "a": "Ideally during spatial coordination (RIBA Stage 3) and continuing through technical design and construction. Starting early prevents conflicts from being locked into the design."
+    },
+    {
+      "q": "Can you coordinate models produced by other teams?",
+      "a": "Yes. We coordinate models from architects, structural engineers and other MEP teams, provided they can be shared in Revit, IFC or Navisworks formats."
+    }
+  ],
+  "cta": {
+    "title": "Request a BIM Coordination Quote",
+    "text": "Tell us about your project, the disciplines involved and your coordination programme. The Lotus Roots will respond with a scope and price. Get in touch to start.",
+    "buttons": []
+  }
+}

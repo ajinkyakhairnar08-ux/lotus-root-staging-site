@@ -1,0 +1,339 @@
+{
+  "meta": {
+    "title": "CAD Services London | 2D & 3D Design",
+    "description": "Looking for accurate CAD services in London? Lotus Roots provides professional 2D drafting and 3D modeling tailored to your needs. Get a quote!",
+    "keywords": [
+      "CAD services London",
+      "CAD drafting services London",
+      "3D CAD design London",
+      "CAD drawing services UK",
+      "CAD design services London",
+      "2D CAD drafting",
+      "3D CAD modelling"
+    ]
+  },
+  "hero": {
+    "h1": "CAD Services in London: 2D Drafting & 3D Modeling Experts",
+    "sub": "",
+    "leads": [
+      "Looking for professional CAD services in London? Lotus Roots Technologies has got you covered. Our comprehensive, expert support drives concepts to detailed, actionable plans. From CAD design services to 3D CAD drawing support, our expertise and CAD support cover it all. Explore more about our CAD design services in the UK."
+    ],
+    "ctas": [
+      {
+        "label": "Get a Free Quote",
+        "href": "mailto:sales@lotusrootstechnologies.com"
+      },
+      {
+        "label": "Contact Our Team",
+        "href": "/contact"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "title": "What are CAD Services",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "CAD stands for Computer-Aided Design, which refers to advanced software-based, precise models, technical drawings and simulations. It helps improve design accuracy, reduce errors and streamline workflows."
+        },
+        {
+          "t": "p",
+          "text": "Professional CAD services are crucial for modern industries as they enable them to visualise, design and refine concepts before they enter the production phase."
+        }
+      ]
+    },
+    {
+      "title": "Why Businesses Need Professional CAD Services London",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "London is a fast-paced, innovative market where competence matters. It demands superior digital design solutions that match new-age consumer needs and expectations."
+        },
+        {
+          "t": "p",
+          "text": "Professional CAD services help UK-based businesses maintain competence and relevance through:"
+        },
+        {
+          "t": "list",
+          "items": [
+            "Exceptional accuracy",
+            "Design output consistency",
+            "Quicker project turnaround",
+            "Seamless scalability"
+          ]
+        },
+        {
+          "t": "p",
+          "text": "CAD design services help businesses deliver better results while ensuring efficiency and compliance."
+        }
+      ]
+    },
+    {
+      "title": "Key Benefits of CAD Services for Businesses",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Here are some reasons that make CAD services a must for modern businesses."
+        },
+        {
+          "t": "cards",
+          "items": [
+            {
+              "title": "High Accuracy",
+              "text": "CAD eliminates manual drafting errors and ensures the designs comply with the specifications and industry standards involved."
+            },
+            {
+              "title": "Faster Project Turnaround",
+              "text": "Automated tools and digital workflows expedite work. Technology helps reduce design time, helping businesses meet deadlines."
+            },
+            {
+              "title": "Cost Efficiency and Resource Optimisation",
+              "text": "CAD drafting services also help minimise rework and material waste, thus lowering project costs."
+            },
+            {
+              "title": "Enhanced Visualisation with 3D CAD",
+              "text": "3D CAD design services provide realistic models, providing a better understanding and enabling decision-making before the project enters the production phase."
+            },
+            {
+              "title": "Improved Collaboration and Design Flexibility",
+              "text": "Cloud-based tools and digital sharing enable better collaboration, simplifying editing and optimising designs."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Our Comprehensive CAD Services",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Our CAD expertise covers a range of services, including the following."
+        },
+        {
+          "t": "cards",
+          "items": [
+            {
+              "title": "CAD Design Services",
+              "text": "Our custom CAD design services meet the unique needs of industries that range from complex construction to product design."
+            },
+            {
+              "title": "CAD Drafting Services",
+              "text": "We also create technical drawings, schematics and documentation to ensure precision project execution."
+            },
+            {
+              "title": "CAD Drawing Services",
+              "text": "Our experts deliver precise and scalable 2D CAD drawing services for layouts, plans and technical illustrations."
+            },
+            {
+              "title": "3D CAD Design Services",
+              "text": "We provide 3D CAD design services that focus on advanced modelling, prototyping and simulation to drive ideas to reality."
+            },
+            {
+              "title": "3D CAD Drawing Services",
+              "text": "Our realistic renderings and visual penetrations improve communication and stakeholder engagement."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "CAD Services for Different Industries in London",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Our CAD services serve a diverse range of industries that includes:"
+        },
+        {
+          "t": "cards",
+          "items": [
+            {
+              "title": "Architecture and Construction",
+              "text": "Building plans, structural designs to ensure accurate and compliant project development."
+            },
+            {
+              "title": "Engineering and Manufacturing",
+              "text": "Precision component design, assembly planning, and production processes."
+            },
+            {
+              "title": "Interior and Product Design",
+              "text": "Detailed modelling and visualisation to create functionally and aesthetically optimised solutions."
+            },
+            {
+              "title": "Automotive and Industrial Design",
+              "text": "Developing complex mechanical systems that ensure high efficiency and accuracy."
+            },
+            {
+              "title": "Infrastructure and Urban Planning",
+              "text": "Managing complex data and creating detailed layouts."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "How CAD Services Help UK Businesses Stay Competitive",
+      "blocks": [
+        {
+          "t": "cards",
+          "items": [
+            {
+              "title": "Meeting UK Industry Standards",
+              "text": "Ensuring compliance with UK regulations."
+            },
+            {
+              "title": "Supporting Digital Transformation",
+              "text": "Adopting modern design practices."
+            },
+            {
+              "title": "Improving Project Efficiency and Delivery",
+              "text": "Streamlining workflows and automation."
+            },
+            {
+              "title": "Enabling Scalable Design Solutions",
+              "text": "Scaling to meet the needs of varying process sizes."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Key Features of Professional CAD Design and Drafting Services",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Our expert, professional CAD design and drafting services include:"
+        },
+        {
+          "t": "cards",
+          "items": [
+            {
+              "title": "2D and 3D Modelling Capabilities",
+              "text": "Comprehensive modelling solutions for different types of design requirements."
+            },
+            {
+              "title": "Design Accuracy and Compliance",
+              "text": "Precision levels that comply with regulatory and technical standards."
+            },
+            {
+              "title": "Advanced CAD Software Integration",
+              "text": "Industry-leading tools for better performance and compatibility."
+            },
+            {
+              "title": "Customisation and Flexibility",
+              "text": "Services and solutions tailored to specific project requirements and expectations."
+            },
+            {
+              "title": "Cloud-Based Collaboration",
+              "text": "Secure, quick and seamless collaboration between teams and stakeholders."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Our CAD Design & Drafting Process",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "At Lotus Roots Technologies, we adopt a disciplined and organised process to achieve the desired outcomes."
+        },
+        {
+          "t": "steps",
+          "items": [
+            {
+              "title": "Requirement Analysis",
+              "text": "Our experts connect with your team to understand your project scope, objectives and technical requirements."
+            },
+            {
+              "title": "Concept Development and Planning",
+              "text": "We develop initial concepts and strategies that set the project trajectory."
+            },
+            {
+              "title": "Design and Drafting Execution",
+              "text": "We create comprehensive CAD models and drawings by leveraging advanced tools."
+            },
+            {
+              "title": "Quality Check and Revisions",
+              "text": "Each aspect of our design undergoes stringent quality checks while incorporating the required revisions."
+            },
+            {
+              "title": "Final Delivery and Support",
+              "text": "Once the design process is complete, we deliver final files and provide ongoing support to help you drive project success."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Why Choose Lotus Roots Technologies for CAD Services in London",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Here are some reasons many of the industry's best trust us for our CAD design services."
+        },
+        {
+          "t": "cards",
+          "items": [
+            {
+              "title": "Experienced CAD Professionals",
+              "text": "We nurture a team of handpicked CAD professionals with years of experience handling diverse projects."
+            },
+            {
+              "title": "Industry-Specific Expertise",
+              "text": "Our experts understand the specific requirements of each project and develop designs to deliver them."
+            },
+            {
+              "title": "Cost-Effective Solutions",
+              "text": "Part of our customer-centric approach involves flexible pricing to help you choose what best aligns with your project needs."
+            },
+            {
+              "title": "Quick Turnaround Time",
+              "text": "We value timelines and adhere to efficient processes to fulfil all our commitments on schedule."
+            },
+            {
+              "title": "Dedicated Client Support",
+              "text": "Our continuous support and clear communication ensure the project stays on track and is completed within the stipulated time."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What are CAD services used for?",
+      "a": "CAD services help create accurate technical drawings, simulations and models for design, engineering and manufacturing projects."
+    },
+    {
+      "q": "What industries benefit from CAD design services?",
+      "a": "Some industries that benefit from our CAD support include construction, engineering, architecture, automotive, manufacturing and product design."
+    },
+    {
+      "q": "How much do CAD services cost in London?",
+      "a": "The cost varies based on factors such as project complexity, scope and the turnaround time. Specific needs require custom quotes."
+    },
+    {
+      "q": "Do you offer 3D CAD design services?",
+      "a": "Yes. Our support also covers comprehensive 3D CAD design services, including modelling, rendering and prototyping."
+    },
+    {
+      "q": "Can CAD services be customised for specific projects?",
+      "a": "Yes. We can customise our CAD services for every project to meet its unique needs."
+    }
+  ],
+  "cta": {
+    "title": "Get Professional CAD Services in London",
+    "text": "Need a tailored quote for your CAD needs? Connect with Lotus Roots Technologies today for reliable, accurate, and scalable CAD design and drafting solutions.",
+    "buttons": [
+      {
+        "label": "Email Us Today",
+        "href": "mailto:sales@lotusrootstechnologies.com"
+      },
+      {
+        "label": "Request a Consultation",
+        "href": "/contact"
+      }
+    ]
+  }
+}

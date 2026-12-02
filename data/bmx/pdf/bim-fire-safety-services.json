@@ -1,0 +1,253 @@
+{
+  "n": 7,
+  "title": "BIM Fire Safety and Fire Protection Modeling",
+  "spec": {
+    "url": "https://www.thelotusroots.co.uk/bim-fire-safety-services/",
+    "slug": "/bim-fire-safety-services/",
+    "primary": "BIM Fire Safety",
+    "secondary": [
+      "fire protection BIM modeling",
+      "sprinkler BIM modeling UK",
+      "fire safety BIM coordination"
+    ],
+    "metaTitle": "BIM Fire Safety Services UK | Fire Protection Modeling",
+    "metaDescription": "BIM fire safety and fire protection modeling for UK projects. Sprinklers, risers and fire- stopping coordinated in 3D with other services. Get a quote.",
+    "h1": "BIM Fire Safety Services and Fire Protection Modeling",
+    "schema": "Service + FAQPage + BreadcrumbList",
+    "internalLinks": "Link to Plumbing BIM (page 5), BIM Coordination (page 2), Electrical BIM (page 4).",
+    "words": "1,032"
+  },
+  "quick": "BIM fire safety uses 3D models to design, coordinate and document fire protection systems such as sprinklers, risers, smoke control and fire-stopping, alongside other building services. It helps teams check that systems fit, remain accessible and align with UK fire safety guidance. The Lotus Roots provides fire protection BIM modeling and coordination for UK projects.",
+  "sections": [
+    {
+      "h2": "What Is BIM Fire Safety?",
+      "items": [
+        {
+          "t": "p",
+          "text": "BIM fire safety means using building information modelling to represent and coordinate fire protection and life safety systems. Rather than treating sprinklers, risers, alarms and compartmentation as separate drawings, they are modelled alongside structure, architecture and other services, so conflicts and compliance questions can be addressed early."
+        },
+        {
+          "t": "p",
+          "text": "Fire protection pipework and equipment must be installed in tight spaces, often after other services, and must not compromise fire-rated construction. A coordinated model lets teams plan routes, openings and penetrations before work starts."
+        }
+      ]
+    },
+    {
+      "h2": "Why Fire Safety Coordination Matters in the UK",
+      "items": [
+        {
+          "t": "p",
+          "text": "Fire safety is among the most closely scrutinised aspects of UK construction. Approved Document B sets out guidance on fire safety in buildings, and the Building Safety Act 2022 has strengthened expectations for higher-risk buildings in England, including the requirement to maintain a golden thread of accurate building information. Well-structured BIM information supports that expectation by keeping design intent, changes and asset data in a single, traceable source."
+        },
+        {
+          "t": "p",
+          "text": "Fire protection BIM helps project teams to:"
+        },
+        {
+          "t": "ul",
+          "items": [
+            "Coordinate sprinkler pipework and heads with ceilings, lighting and ductwork",
+            "Plan penetrations through fire-rated walls and floors, and where fire stopping is required",
+            "Route risers and fire mains with access and maintenance clearances",
+            "Check detector, sounder and emergency lighting locations against other services",
+            "Keep accurate records of fire safety systems for handover and operation"
+          ]
+        }
+      ]
+    },
+    {
+      "h2": "Our Fire Protection BIM Modeling Scope",
+      "items": [
+        {
+          "t": "h3",
+          "text": "Sprinkler systems"
+        },
+        {
+          "t": "p",
+          "text": "Sprinkler mains, distribution pipework, heads, valve sets, tanks and pumps, modelled with coverage layouts and clearances from ceilings, lights and obstructions."
+        },
+        {
+          "t": "h3",
+          "text": "Wet and dry risers and hose systems"
+        },
+        {
+          "t": "p",
+          "text": "Rising mains, landing valves, inlet boxes and hose reels, coordinated with stair cores, lobbies and shafts."
+        },
+        {
+          "t": "h3",
+          "text": "Fire detection and alarm"
+        },
+        {
+          "t": "p",
+          "text": "Detectors, call points, sounders and panels, modelled with containment routes and cabinet locations."
+        },
+        {
+          "t": "h3",
+          "text": "Smoke control and ventilation"
+        },
+        {
+          "t": "p",
+          "text": "Smoke extract ductwork, dampers, shafts and fans, coordinated with fire strategy and mechanical design."
+        },
+        {
+          "t": "h3",
+          "text": "Fire stopping and penetrations"
+        },
+        {
+          "t": "p",
+          "text": "Openings through compartment walls and floors, identified in the model so that fire stopping can be planned and recorded."
+        }
+      ]
+    },
+    {
+      "h2": "How We Deliver Fire Safety BIM",
+      "items": [
+        {
+          "t": "ol-list",
+          "items": [
+            {
+              "n": 1,
+              "text": "Information review. We review the fire strategy, sprinkler design information and architectural and structural models."
+            },
+            {
+              "n": 2,
+              "text": "Model set-up. We define systems, parameters and naming so fire protection information is structured and searchable."
+            },
+            {
+              "n": 3,
+              "text": "Modeling. We build fire protection systems to the agreed level of detail and coordinate them with other services."
+            },
+            {
+              "n": 4,
+              "text": "Penetration coordination. We identify openings in fire-rated elements and align them with other trades."
+            },
+            {
+              "n": 5,
+              "text": "Drawings and data. We issue coordinated drawings, schedules and structured data for design, installation and handover."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "h2": "Relevant UK Standards and Guidance",
+      "items": [
+        {
+          "t": "table",
+          "rows": [
+            [
+              "Reference",
+              "Relevance to BIM Modelling"
+            ],
+            [
+              "Approved Document B",
+              "Fire safety guidance for buildings in England"
+            ],
+            [
+              "BS 9999 and BS 9991",
+              "Fire safety design guidance for non-residential and residential buildings"
+            ],
+            [
+              "BS EN 12845 and BS 9251",
+              "Sprinkler systems for commercial and residential buildings"
+            ],
+            [
+              "BS 9990",
+              "Wet and dry riser systems"
+            ],
+            [
+              "BS 5839-1 and BS 5266-1",
+              "Fire detection and alarm, and emergency lighting"
+            ],
+            [
+              "BS EN ISO 19650",
+              "Information management for BIM, including structured handover data"
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "text": "Fire protection design remains the responsibility of the appointed fire engineer or specialist designer. Our role is to model, coordinate and document the design information provided."
+        }
+      ]
+    },
+    {
+      "h2": "Common Fire Protection Coordination Challenges",
+      "items": [
+        {
+          "t": "ul",
+          "items": [
+            "Sprinkler mains and branches competing with ductwork and lighting in ceiling voids",
+            "Penetrations through compartment walls and floors that are not identified until installation",
+            "Riser locations that do not leave room for valves, inlets and maintenance access",
+            "Changes to partition layouts that affect sprinkler coverage and detector locations"
+          ]
+        }
+      ]
+    },
+    {
+      "h2": "Fire Protection Modeling Through Construction and Handover",
+      "items": [
+        {
+          "t": "p",
+          "text": "Fire protection information needs to stay accurate beyond design. We update models as the design changes, record the final positions of equipment and penetrations, and structure asset data so that fire safety systems can be maintained and inspected over the life of the building."
+        }
+      ]
+    },
+    {
+      "h2": "Working With Fire Engineers and Specialist Designers",
+      "items": [
+        {
+          "t": "p",
+          "text": "Our role sits alongside the fire engineer, sprinkler designer and fire alarm specialist. We take their design information, build it into the coordinated model and feed back any space, access or clearance problems, so that the fire strategy can be delivered as intended and any necessary changes are agreed early. We also keep a clear record of every change, so the fire protection information in the model always matches what is built. That traceability is valuable at handover and when buildings are later altered or refurbished."
+        }
+      ]
+    },
+    {
+      "h2": "Why Choose The Lotus Roots for BIM Fire Safety",
+      "items": [
+        {
+          "t": "ul",
+          "items": [
+            "Modeling teams familiar with fire protection layouts and how they interact with other services",
+            "Clear penetration and clearance coordination that supports fire stopping",
+            "Structured data that helps maintain a golden thread of information",
+            "Coordinated deliverables that suit designers, contractors and specialists"
+          ]
+        }
+      ]
+    },
+    {
+      "h2": "Get a Fire Protection BIM Quote",
+      "items": [
+        {
+          "t": "p",
+          "text": "Share your fire strategy, sprinkler design and project programme with The Lotus Roots. We will review the information and provide a scope and price. Contact us to discuss your project."
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What is BIM for fire safety?",
+      "a": "BIM for fire safety means modeling and coordinating fire protection systems, such as sprinklers, risers, detection and smoke control, within the same 3D environment as other building services and structure."
+    },
+    {
+      "q": "Can you model sprinkler systems in Revit?",
+      "a": "Yes. We model sprinkler mains, pipework, heads and equipment in Revit and coordinate them with ceilings, lighting and other services."
+    },
+    {
+      "q": "Does BIM help with fire stopping?",
+      "a": "Yes. Penetrations through fire-rated walls and floors can be identified and coordinated in the model, which helps plan and record fire stopping."
+    },
+    {
+      "q": "What is the golden thread and how does BIM support it?",
+      "a": "The golden thread is the accurate and up-to-date building information required for higher-risk buildings in England under the Building Safety Act 2022. Structured BIM data helps keep design, change and asset information traceable."
+    },
+    {
+      "q": "Do you provide fire protection design?",
+      "a": "No. We model, coordinate and document the design information supplied by the appointed fire engineer or specialist designer."
+    }
+  ]
+}

@@ -1,0 +1,265 @@
+{
+  "meta": {
+    "title": "Architectural Design Services UK | BIM & CAD Drawings",
+    "description": "Architectural design services for UK projects: concept layouts, planning and technical drawings, and architectural BIM models. Request a quote today.",
+    "keywords": [
+      "Architectural Design Services",
+      "architectural drawing services UK",
+      "architectural BIM modeling",
+      "architectural CAD drafting"
+    ]
+  },
+  "spec": {
+    "primary": "Architectural Design Services",
+    "secondary": [
+      "architectural drawing services UK",
+      "architectural BIM modeling",
+      "architectural CAD drafting"
+    ],
+    "h1": "Architectural Design Services for UK Projects",
+    "words": "1,009"
+  },
+  "hero": {
+    "h1": "Architectural Design Services for UK Projects",
+    "sub": "",
+    "leads": [
+      "Architectural design services turn a project brief into spatial layouts, drawings and models that can be approved, priced and built. They cover concept design, planning and technical drawings, and architectural BIM models. The Lotus Roots provides architectural design, drawing and BIM modeling support for UK developers, contractors and design teams, coordinated with MEP and structural information."
+    ],
+    "ctas": []
+  },
+  "sections": [
+    {
+      "title": "What Are Architectural Design Services?",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Architectural design services take a project from an idea to a buildable design. They define how a building looks, how spaces are arranged, how people move through it and how it is put together. The output ranges from sketches and layouts through to planning drawings, technical drawings and 3D models."
+        },
+        {
+          "t": "p",
+          "text": "Good architectural design does not exist in isolation. Structure, building services, fire safety and cost all shape the final design, which is why we develop architectural information in a coordinated BIM environment alongside the other disciplines."
+        }
+      ]
+    },
+    {
+      "title": "Our Architectural Design Services",
+      "blocks": [
+        {
+          "t": "cards",
+          "items": [
+            {
+              "title": "Concept design and space planning",
+              "text": "Layout options, massing studies, area schedules and early 3D views that help clients and stakeholders test ideas before committing to detailed design."
+            },
+            {
+              "title": "Planning application drawings",
+              "text": "Existing and proposed plans, elevations and sections prepared to the standard expected by UK local planning authorities, together with site and location plans."
+            },
+            {
+              "title": "Technical design and construction drawings",
+              "text": "Detailed plans, sections, elevations, wall build-ups, door and window schedules, and construction details that contractors can price and build from."
+            },
+            {
+              "title": "Architectural BIM modeling",
+              "text": "Architectural Revit models containing walls, floors, roofs, openings, finishes and room data, ready to be coordinated with structural and MEP models."
+            },
+            {
+              "title": "Fit-out, refurbishment and as-built drawings",
+              "text": "Layouts and drawings for interior fit-outs, refurbishments and change-of-use projects, along with as-built drawings produced from surveys and site information."
+            },
+            {
+              "title": "Scan to BIM and survey conversion",
+              "text": "Architectural models of existing buildings produced from point cloud data, measured surveys or legacy drawings."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Why Architectural Design and MEP Coordination Belong Together",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Ceiling heights, riser sizes, plant rooms and openings are architectural decisions that depend on building services. When the architectural model is developed alongside MEP information, the team avoids late changes such as enlarged risers, lowered ceilings or relocated plant."
+        },
+        {
+          "t": "p",
+          "text": "Because The Lotus Roots also provides MEP BIM modeling and clash detection, clients can benefit from architectural and services information that is developed together and checked in the same model."
+        }
+      ]
+    },
+    {
+      "title": "Our Design and Drawing Process",
+      "blocks": [
+        {
+          "t": "steps",
+          "items": [
+            {
+              "title": "Brief and information gathering",
+              "text": "We review the brief, site information, surveys, constraints and any existing drawings."
+            },
+            {
+              "title": "Concept and layout",
+              "text": "We develop layouts, area schedules and options for review."
+            },
+            {
+              "title": "Design development",
+              "text": "We refine the design, coordinating with structural and building services information."
+            },
+            {
+              "title": "Drawing and model production",
+              "text": "We produce planning, technical and construction information from a coordinated model or CAD files."
+            },
+            {
+              "title": "Review and issue",
+              "text": "We incorporate comments, issue revisions and maintain drawing registers."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Typical Deliverables",
+      "blocks": [
+        {
+          "t": "table",
+          "head": [
+            "Deliverable",
+            "Format"
+          ],
+          "rows": [
+            [
+              "Concept layouts and area schedules",
+              "PDF, DWG"
+            ],
+            [
+              "Planning drawings",
+              "PDF, DWG"
+            ],
+            [
+              "Technical and construction drawings",
+              "PDF, DWG"
+            ],
+            [
+              "Architectural BIM model",
+              "RVT, IFC"
+            ],
+            [
+              "Door, window and finish schedules",
+              "XLSX, PDF"
+            ],
+            [
+              "As-built and survey drawings",
+              "PDF, DWG, RVT"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Standards and Regulations We Work Around",
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "Building Regulations Approved Documents, including Parts B (fire safety), L (energy), M (access) and F (ventilation)",
+            "RIBA Plan of Work 2020 stages for design development and information",
+            "BS EN ISO 19650 for information management and BIM delivery",
+            "Client, contractor or local authority drawing and submission requirements"
+          ]
+        },
+        {
+          "t": "p",
+          "text": "Where a project requires a registered architect for statutory or planning responsibility, we work alongside them to produce drawings, models and supporting information."
+        }
+      ]
+    },
+    {
+      "title": "Sectors We Support",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "We provide architectural design and drawing support for residential developments, commercial offices, retail and hospitality fit-outs, education, healthcare and industrial buildings."
+        }
+      ]
+    },
+    {
+      "title": "Typical Architectural Projects We Support",
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "Residential schemes, extensions and conversions",
+            "Commercial office fit-outs and refurbishments",
+            "Retail, restaurant and hospitality layouts",
+            "Education and healthcare layouts and refurbishments",
+            "Industrial, warehouse and logistics buildings"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Designing for Regulations and Sustainability",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "UK projects must meet increasingly demanding energy, overheating, access and fire safety expectations. We design and draw with these requirements in mind, coordinating wall build-ups, glazing, ventilation routes and plant space with the wider design team. Early coordination makes it easier to meet Building Regulations without compromising the design."
+        }
+      ]
+    },
+    {
+      "title": "Coordinated Information From Concept to Construction",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Architectural information is used by every other discipline, so accuracy matters. We keep drawings, schedules and models consistent as the design develops, and issue clearly numbered revisions so that structural engineers, MEP designers and contractors always work from the latest layout. This reduces queries during construction and gives the client a more reliable record of the design."
+        },
+        {
+          "t": "p",
+          "text": "Whether you need a single set of drawings or a continuing design support team, we adapt to your standards, software and programme, and keep communication clear throughout. Clear, organised drawing sets also make planning and building control submissions smoother, with fewer requests for clarification."
+        }
+      ]
+    },
+    {
+      "title": "Why Choose The Lotus Roots for Architectural Design Services",
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "Architectural information developed with MEP and structural coordination in mind",
+            "Flexible working in AutoCAD or Revit, to your standards and templates",
+            "Clear communication and organised revisions",
+            "One team that can support design, drawings, BIM and coordination"
+          ]
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What do architectural design services include?",
+      "a": "They typically include concept design, space planning, planning drawings, technical and construction drawings, and architectural BIM models, along with schedules and supporting information."
+    },
+    {
+      "q": "Can you produce planning application drawings?",
+      "a": "Yes. We prepare existing and proposed plans, elevations, sections and site plans to the standard expected for UK planning submissions."
+    },
+    {
+      "q": "Do you work in Revit or AutoCAD?",
+      "a": "Both. We produce architectural information in AutoCAD or as Revit BIM models, depending on the project and your requirements."
+    },
+    {
+      "q": "Can you coordinate architectural drawings with MEP design?",
+      "a": "Yes. Because we also provide MEP BIM modeling and clash detection, architectural and services information can be developed and checked together."
+    },
+    {
+      "q": "Can you create drawings of existing buildings?",
+      "a": "Yes. We produce as-built and existing building drawings and models from surveys, point cloud data, PDFs and site measurements. Developer Notes and Technical SEO Guidelines"
+    }
+  ],
+  "cta": {
+    "title": "Request an Architectural Design Quote",
+    "text": "Share your brief, site information and programme with The Lotus Roots. We will review the details and respond with a proposed scope and price. Contact us to get started.",
+    "buttons": []
+  }
+}

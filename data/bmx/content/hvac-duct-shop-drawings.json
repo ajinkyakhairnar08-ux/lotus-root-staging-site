@@ -1,0 +1,260 @@
+{
+  "meta": {
+    "title": "HVAC Duct Shop Drawings & Prefabricated MEP Drawings",
+    "description": "HVAC duct shop drawings and prefabricated MEP drawings for UK fabricators and contractors. Fabrication-ready, coordinated and clash-free. Get a quote.",
+    "keywords": [
+      "HVAC Duct Shop Drawings",
+      "Prefabricated MEP Drawings",
+      "ductwork fabrication drawings",
+      "MEP prefabrication UK",
+      "MEP spool drawings"
+    ]
+  },
+  "spec": {
+    "primary": "HVAC Duct Shop Drawings",
+    "secondary": [
+      "Prefabricated MEP Drawings",
+      "ductwork fabrication drawings",
+      "MEP prefabrication UK",
+      "MEP spool drawings"
+    ],
+    "h1": "HVAC Duct Shop Drawings and Prefabricated MEP Drawings",
+    "words": "1,020"
+  },
+  "hero": {
+    "h1": "HVAC Duct Shop Drawings and Prefabricated MEP Drawings",
+    "sub": "",
+    "leads": [
+      "HVAC duct shop drawings are detailed fabrication drawings showing every duct section, fitting, dimension and joint needed to manufacture and install ductwork. Prefabricated MEP drawings extend this to pipework, containment and modules built off site. The Lotus Roots produces coordinated, fabrication-ready shop drawings for UK ductwork fabricators and MEP contractors."
+    ],
+    "ctas": []
+  },
+  "sections": [
+    {
+      "title": "What Are HVAC Duct Shop Drawings?",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "HVAC duct shop drawings turn a coordinated design into instructions a workshop can build from. Each drawing shows duct sizes, lengths, shapes, fittings, flanges and joints, along with insulation, access doors, dampers, hangers and support positions. Drawings are cut into manageable sections with unique references, so every piece can be fabricated, labelled, delivered and installed in the right place."
+        },
+        {
+          "t": "p",
+          "text": "Good shop drawings are only possible when the underlying design has been fully coordinated. That is why we generate them from coordinated BIM models rather than redrawing from design layouts."
+        }
+      ]
+    },
+    {
+      "title": "What Are Prefabricated MEP Drawings?",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Prefabricated MEP drawings support the manufacture of services assemblies off site. These may include pipework spools, plant room skids, riser modules, multi-service racks, containment assemblies and bathroom or plant pods. Off-site assembly can reduce time on site and improve quality, but only when every component is modelled and coordinated precisely before manufacture."
+        }
+      ]
+    },
+    {
+      "title": "Why Fabrication Drawings Matter on UK Projects",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Modern methods of construction and tight programmes are pushing more MEP work into workshops. Accurate shop drawings are essential to make that work. Errors found after fabrication mean scrapped material and delays, while errors found in the model cost very little to fix."
+        },
+        {
+          "t": "list",
+          "items": [
+            "Fewer site modifications and less on-site cutting",
+            "Higher fabrication accuracy and consistent quality",
+            "Faster installation through clear sequencing and labelling",
+            "Reduced waste and tidier sites",
+            "Better control of cost, programme and health and safety risk"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Our Shop Drawing and Prefabrication Services",
+      "blocks": [
+        {
+          "t": "cards",
+          "items": [
+            {
+              "title": "HVAC duct shop drawings",
+              "text": "Rectangular, circular and flat oval ductwork with fittings, transformations, dampers, attenuators and access doors, detailed to your fabricator's standards and to BESA DW/144 practice where specified."
+            },
+            {
+              "title": "Pipework spool drawings",
+              "text": "Isometric and plan spool drawings for heating, chilled water, domestic water and fire protection pipework, including weld or joint references, cut lengths and fittings."
+            },
+            {
+              "title": "Containment and support drawings",
+              "text": "Cable tray, basket and trunking layouts with support positions and builder's work coordination."
+            },
+            {
+              "title": "Modular and skid assemblies",
+              "text": "Plant skids, riser modules and multi-service racks, detailed for manufacture, transport and installation."
+            },
+            {
+              "title": "Builder's work and penetration drawings",
+              "text": "Opening schedules and drawings showing sizes, positions and fire stopping requirements for walls, slabs and shafts."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Our Shop Drawing Process",
+      "blocks": [
+        {
+          "t": "steps",
+          "items": [
+            {
+              "title": "Receive coordinated model or design",
+              "text": "We start from a coordinated BIM model or work with your design team to coordinate the layout first."
+            },
+            {
+              "title": "Agree standards",
+              "text": "We confirm fabrication standards, joint types, material specifications, section lengths and labelling conventions."
+            },
+            {
+              "title": "Model to fabrication level",
+              "text": "We develop the model to fabrication detail, including fittings, flanges, hangers and insulation."
+            },
+            {
+              "title": "Produce drawings",
+              "text": "We generate shop drawings, spool sheets, cut lists and schedules from the model."
+            },
+            {
+              "title": "Review and issue",
+              "text": "We issue for review, incorporate comments and release for manufacture."
+            },
+            {
+              "title": "Support during installation",
+              "text": "We update drawings for site changes and produce as-built information where required."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "What Is Included in a Shop Drawing Package",
+      "blocks": [
+        {
+          "t": "table",
+          "head": [
+            "Item",
+            "Description"
+          ],
+          "rows": [
+            [
+              "Plan and section drawings",
+              "Coordinated layouts showing duct and pipe routes"
+            ],
+            [
+              "Fabrication sheets",
+              "Dimensioned drawings of each duct section or spool"
+            ],
+            [
+              "Cut lists and schedules",
+              "Quantities, sizes and materials for manufacture"
+            ],
+            [
+              "Hanger and support layouts",
+              "Positions and types for installation"
+            ],
+            [
+              "Labelling and tagging",
+              "Unique references linked to the model"
+            ],
+            [
+              "Builder's work drawings",
+              "Openings, sleeves and fire stopping information"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Who We Work With",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "We support ductwork fabricators, mechanical contractors, MEP subcontractors, main contractors and offsite manufacturers. Whether you need drawings for a single package or ongoing detailing capacity, we can work in your drawing standards and template formats."
+        }
+      ]
+    },
+    {
+      "title": "Benefits for Fabricators and Contractors",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Fabrication drawings produced from a coordinated model reduce queries between the workshop and site, because every section already fits its neighbours and its route. Fabricators gain consistent information for cutting, labelling and packing. Contractors gain a clear installation sequence and fewer last-minute modifications."
+        }
+      ]
+    },
+    {
+      "title": "Information We Need to Get Started",
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "Design drawings, schematics or a coordinated Revit or Navisworks model",
+            "Architectural and structural backgrounds",
+            "Duct specification, pressure class and material requirements",
+            "Fabricator standards, section lengths, joint types and labelling conventions",
+            "Project programme and delivery sequence"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Quality Checks Before Release",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Before drawings are issued for manufacture, we check section dimensions, joint types, fittings and labelling against your standards, and confirm that every item matches the coordinated model. Where a drawing needs to change after release, revisions are clearly marked so the workshop and site teams always work from the latest information. This is particularly important on repeat floors and modular packages, where one error can be multiplied across dozens of identical assemblies before anyone notices it on site."
+        }
+      ]
+    },
+    {
+      "title": "Why Choose The Lotus Roots for Shop Drawings",
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "Drawings generated from coordinated BIM models, reducing inconsistencies",
+            "Detailing built around how fabricators and installers actually work",
+            "Clear labelling and documentation that site teams can follow",
+            "Scalable capacity for tight fabrication programmes"
+          ]
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What are HVAC duct shop drawings?",
+      "a": "HVAC duct shop drawings are detailed fabrication drawings showing each duct section, fitting, dimension, joint and support needed to manufacture and install a ductwork system."
+    },
+    {
+      "q": "What is the difference between coordination drawings and shop drawings?",
+      "a": "Coordination drawings show how services fit together and resolve clashes. Shop drawings go further, providing fabrication-level detail so components can be manufactured and installed."
+    },
+    {
+      "q": "What are prefabricated MEP drawings?",
+      "a": "They are drawings that support off-site manufacture of MEP assemblies such as pipework spools, plant skids, riser modules and containment racks, detailed for fabrication, transport and installation."
+    },
+    {
+      "q": "Do you follow BESA DW/144?",
+      "a": "Yes. Where specified, we detail sheet metal ductwork to BESA DW/144 practice and to your fabricator's standards."
+    },
+    {
+      "q": "Can you work to our drawing standards and title blocks?",
+      "a": "Yes. We can work to your templates, naming conventions and labelling standards so drawings fit into your workflow."
+    }
+  ],
+  "cta": {
+    "title": "Request Shop Drawings or Prefabrication Support",
+    "text": "Send The Lotus Roots your coordinated model or design drawings, along with your fabrication standards and programme. We will respond with a scope and quote. Contact us to start.",
+    "buttons": []
+  }
+}

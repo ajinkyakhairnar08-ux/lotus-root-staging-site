@@ -1,0 +1,270 @@
+{
+  "n": 10,
+  "title": "Building Information Modeling (BIM) Services",
+  "spec": {
+    "url": "https://www.thelotusroots.co.uk/bim-services/",
+    "slug": "/bim-services/",
+    "primary": "Building Information Modeling (BIM) Services",
+    "secondary": [
+      "BIM services UK",
+      "BIM modelling services",
+      "BIM outsourcing UK",
+      "Scan to BIM",
+      "BIM for contractors"
+    ],
+    "metaTitle": "Building Information Modeling (BIM) Services UK",
+    "metaDescription": "BIM services for UK construction: architectural, structural and MEP BIM modeling, coordination and ISO 19650 information management. Request a quote.",
+    "h1": "Building Information Modeling (BIM) Services for UK Construction",
+    "schema": "Service + FAQPage + BreadcrumbList",
+    "internalLinks": "Link to every service page (1–9, 11) from the service overview section.",
+    "words": "1,023"
+  },
+  "quick": "Building Information Modeling (BIM) services create and manage digital 3D models of buildings, along with the data attached to them, to improve design, coordination, construction and operation. The Lotus Roots provides BIM modeling, MEP coordination, clash detection and information management for UK consultants, contractors and developers, aligned with BS EN ISO 19650.",
+  "sections": [
+    {
+      "h2": "What Is Building Information Modeling?",
+      "items": [
+        {
+          "t": "p",
+          "text": "Building Information Modeling is a way of designing, delivering and managing buildings using shared digital models. A BIM model is more than 3D geometry. Every element carries information, such as type, material, dimensions, performance and manufacturer, which can be filtered, scheduled and exchanged between project teams."
+        },
+        {
+          "t": "p",
+          "text": "UK BIM practice is built around the BS EN ISO 19650 series, which sets out how information should be organised, exchanged and managed across a building's life. The UK BIM Framework gives guidance for applying those standards on UK projects."
+        }
+      ]
+    },
+    {
+      "h2": "Why BIM Services Matter for UK Projects",
+      "items": [
+        {
+          "t": "ul",
+          "items": [
+            "Better coordination: design teams resolve conflicts in the model rather than on site.",
+            "Reliable information: drawings, schedules and quantities come from one source.",
+            "Client requirements: many UK clients and public sector bodies specify BIM and ISO 19650 workflows.",
+            "Programme certainty: earlier decisions and fewer RFIs support more predictable delivery.",
+            "Lifecycle value: structured asset data supports operation, maintenance and refurbishment."
+          ]
+        }
+      ]
+    },
+    {
+      "h2": "Our BIM Services",
+      "items": [
+        {
+          "t": "h3",
+          "text": "MEP BIM modeling"
+        },
+        {
+          "t": "p",
+          "text": "3D models of HVAC, electrical, plumbing and fire protection systems, built in Revit and coordinated with other disciplines. See our MEP BIM Modeling Services page for scope and deliverables."
+        },
+        {
+          "t": "h3",
+          "text": "BIM coordination and clash detection"
+        },
+        {
+          "t": "p",
+          "text": "Federated model management, clash detection and issue tracking that resolves conflicts before construction. Visit our BIM Coordination and Clash Detection page to learn more."
+        },
+        {
+          "t": "h3",
+          "text": "Architectural and structural BIM modeling"
+        },
+        {
+          "t": "p",
+          "text": "Architectural and structural models and drawings that provide the foundation for coordinated design, planning submissions and construction information."
+        },
+        {
+          "t": "h3",
+          "text": "Scan to BIM and as-built modeling"
+        },
+        {
+          "t": "p",
+          "text": "Models of existing buildings created from point cloud data, surveys or drawings, supporting refurbishment, retrofit and fit-out projects."
+        },
+        {
+          "t": "h3",
+          "text": "Shop drawings and prefabrication"
+        },
+        {
+          "t": "p",
+          "text": "Fabrication-level models and drawings for ductwork, pipework and containment. Explore our HVAC Duct Shop Drawings service."
+        },
+        {
+          "t": "h3",
+          "text": "Quantity take-off and 4D/5D support"
+        },
+        {
+          "t": "p",
+          "text": "Quantities extracted from models to support cost planning, and model data prepared for programme sequencing and construction planning."
+        },
+        {
+          "t": "h3",
+          "text": "BIM management and information management"
+        },
+        {
+          "t": "p",
+          "text": "BIM execution plans, common data environment set-up, model standards, naming conventions and audits that keep project information organised and compliant."
+        }
+      ]
+    },
+    {
+      "h2": "Our BIM Delivery Approach",
+      "items": [
+        {
+          "t": "ol-list",
+          "items": [
+            {
+              "n": 1,
+              "text": "Understand the requirements. We review the EIR, project brief, stage and programme."
+            },
+            {
+              "n": 2,
+              "text": "Plan the information. We prepare or contribute to the BIM execution plan, including responsibilities, levels of information need and model structure."
+            },
+            {
+              "n": 3,
+              "text": "Model and coordinate. We build discipline models and coordinate them in a federated environment."
+            },
+            {
+              "n": 4,
+              "text": "Check and issue. Models pass internal quality checks and are shared via the common data environment."
+            },
+            {
+              "n": 5,
+              "text": "Hand over. We deliver models, drawings and structured data for construction and operation."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "h2": "BIM Deliverables",
+      "items": [
+        {
+          "t": "table",
+          "rows": [
+            [
+              "Deliverable",
+              "Typical Format",
+              "Used For"
+            ],
+            [
+              "Discipline models",
+              "RVT, IFC",
+              "Design, coordination and construction"
+            ],
+            [
+              "Federated model",
+              "NWD, NWC",
+              "Clash detection and review"
+            ],
+            [
+              "Drawings and sheets",
+              "PDF, DWG",
+              "Tender and construction information"
+            ],
+            [
+              "Schedules and quantities",
+              "XLSX, PDF",
+              "Costing and procurement"
+            ],
+            [
+              "BIM execution plan and standards",
+              "PDF, DOCX",
+              "Information management"
+            ],
+            [
+              "Asset data",
+              "COBie, XLSX",
+              "Handover and facilities management"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "h2": "Sectors We Serve",
+      "items": [
+        {
+          "t": "p",
+          "text": "Our BIM services support commercial, residential, mixed-use, healthcare, education, retail, industrial, logistics and data centre projects across the UK. Whether the project is new build, refurbishment or retrofit, we adapt our approach to the level of detail and information the project needs."
+        }
+      ]
+    },
+    {
+      "h2": "How BIM Reduces Project Risk",
+      "items": [
+        {
+          "t": "p",
+          "text": "Most construction risk comes from information that is late, wrong or inconsistent. BIM reduces that risk by putting design information in one coordinated place. Teams can review options visually, test constructability, check quantities and track changes. Problems that would normally appear on site are found in the model, when they are quicker and cheaper to fix."
+        }
+      ]
+    },
+    {
+      "h2": "Levels of Information Need",
+      "items": [
+        {
+          "t": "p",
+          "text": "Under BS EN ISO 19650, the amount of geometric and alphanumeric information in a model is defined as the level of information need. We agree this with you at the start of each project, so that models contain what is needed for each stage and nothing more. This keeps models efficient to produce and straightforward to use."
+        }
+      ]
+    },
+    {
+      "h2": "Flexible Engagement Models",
+      "items": [
+        {
+          "t": "p",
+          "text": "Every project is different, so we offer flexible ways of working. You can appoint us for a single discipline, a complete BIM package or ongoing support for your own team. We can work within your common data environment, templates and standards, and scale resources up or down to match your programme. We also provide audit and review support for teams that already have models but need them checked against ISO 19650 requirements, naming conventions or client standards before issue."
+        }
+      ]
+    },
+    {
+      "h2": "Why Choose The Lotus Roots for BIM Services",
+      "items": [
+        {
+          "t": "ul",
+          "items": [
+            "A multi-discipline team that covers architecture, structure and MEP",
+            "Workflows aligned with BS EN ISO 19650 and UK practice",
+            "Clear communication, structured information and consistent quality",
+            "Flexible engagement, from a single package to ongoing project support"
+          ]
+        }
+      ]
+    },
+    {
+      "h2": "Talk to Our BIM Team",
+      "items": [
+        {
+          "t": "p",
+          "text": "Tell The Lotus Roots about your project, its stage and your BIM requirements. We will propose an approach, timeline and price. Contact us to start the conversation."
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What are BIM services?",
+      "a": "BIM services cover the creation, coordination and management of digital 3D building models and their data, including modeling, clash detection, drawings, quantities, information management and handover."
+    },
+    {
+      "q": "What is the difference between BIM and CAD?",
+      "a": "CAD produces drawings made of lines and shapes. BIM produces an intelligent 3D model of objects with data, from which drawings, schedules and clash checks are generated automatically."
+    },
+    {
+      "q": "What is ISO 19650?",
+      "a": "BS EN ISO 19650 is the international standard for organising and managing information throughout the life of a built asset using BIM. It is widely used in the UK and underpins many client requirements."
+    },
+    {
+      "q": "Do you offer Scan to BIM?",
+      "a": "Yes. We create models of existing buildings from point cloud data, surveys and drawings to support refurbishment, retrofit and fit-out."
+    },
+    {
+      "q": "Can you work with our existing BIM team?",
+      "a": "Yes. We can provide additional capacity, take on specific disciplines or packages, and work within your standards, templates and common data environment."
+    }
+  ]
+}

@@ -1,0 +1,267 @@
+{
+  "n": 3,
+  "title": "HVAC BIM Coordination and Mechanical Modelling",
+  "spec": {
+    "url": "https://www.thelotusroots.co.uk/hvac-bim-modeling-coordination/",
+    "slug": "/hvac-bim-modeling-coordination/",
+    "primary": "HVAC BIM Coordination Services",
+    "secondary": [
+      "mechanical modelling",
+      "BIM for mechanical engineers",
+      "HVAC BIM modeling UK"
+    ],
+    "metaTitle": "HVAC BIM Coordination & Mechanical Modelling UK",
+    "metaDescription": "HVAC BIM coordination and mechanical modelling for UK engineers and contractors. Ductwork, pipework and plant modelled and clash-free. Request a quote.",
+    "h1": "HVAC BIM Coordination Services and Mechanical Modelling",
+    "schema": "Service + FAQPage + BreadcrumbList",
+    "internalLinks": "Link to Duct Shop Drawings (page 8), BIM Coordination (page 2), MEP BIM Modeling (page 1).",
+    "words": "1,022"
+  },
+  "quick": "HVAC BIM coordination combines mechanical models of ductwork, pipework and plant with architectural, structural and other services models to remove clashes and confirm that systems fit and can be maintained. Mechanical modelling is the foundation: accurate 3D models of heating, ventilation and air conditioning systems. The Lotus Roots provides both for UK mechanical engineers, consultants and contractors.",
+  "sections": [
+    {
+      "h2": "What Is Mechanical Modelling in BIM?",
+      "items": [
+        {
+          "t": "p",
+          "text": "Mechanical modelling is the creation of 3D BIM models of heating, ventilation, air conditioning and associated plant. Ducts, pipes, air handling units, fans, boilers, chillers, heat pumps, terminals and valves are built as objects with real sizes, systems and performance data."
+        },
+        {
+          "t": "p",
+          "text": "Unlike a 2D layout, a mechanical model can be queried and coordinated. You can check that a duct clears a beam, that a pump has service access and that insulation thickness fits within the available void."
+        }
+      ]
+    },
+    {
+      "h2": "BIM for Mechanical Engineers: What Changes",
+      "items": [
+        {
+          "t": "p",
+          "text": "For mechanical engineers, BIM moves effort from drawing lines to managing information. Design decisions made in the model flow directly into drawings, schedules and quantities. Sizing, routing and equipment selection become visible to the whole team, which improves coordination with architects, structural engineers and electrical designers."
+        },
+        {
+          "t": "p",
+          "text": "Mechanical engineers benefit from BIM in several practical ways:"
+        },
+        {
+          "t": "ul",
+          "items": [
+            "Faster design iteration, because layout changes update drawings and schedules automatically",
+            "Early visibility of plant space and riser requirements",
+            "Better evidence for design decisions in coordination meetings",
+            "Cleaner handover of equipment data for operation and maintenance",
+            "Stronger alignment with Building Regulations and CIBSE guidance when performance data is held in the model"
+          ]
+        },
+        {
+          "t": "p",
+          "text": "Our team supports engineers who prefer to retain design responsibility but need dependable modelling capacity, as well as contractors who need models built to installation standard."
+        }
+      ]
+    },
+    {
+      "h2": "Our HVAC BIM Modelling Scope",
+      "items": [
+        {
+          "t": "ul",
+          "items": [
+            "Ductwork: supply, extract, fresh air and smoke extract systems, including fittings, dampers, attenuators and insulation",
+            "Pipework: heating, chilled water, refrigerant and condenser systems with valves, supports allowances and insulation",
+            "Plant: air handling units, boilers, chillers, heat pumps, pumpsets, VRF outdoor units and ventilation plant",
+            "Terminals: diffusers, grilles, fan coil units, chilled beams and radiators",
+            "Plant rooms and risers, including access, lifting and maintenance zones",
+            "Specialist ventilation: car park, kitchen extract and laboratory systems"
+          ]
+        }
+      ]
+    },
+    {
+      "h2": "HVAC BIM Coordination Services",
+      "items": [
+        {
+          "t": "p",
+          "text": "HVAC services are usually the largest in cross-section, which makes them the first to clash. Our HVAC BIM coordination services focus on keeping mechanical systems buildable and maintainable while protecting space for other trades."
+        },
+        {
+          "t": "h3",
+          "text": "Ceiling void and riser coordination"
+        },
+        {
+          "t": "p",
+          "text": "We check ductwork and pipework against structure, ceilings, lighting, sprinklers and containment to confirm that every service has a defined zone and that clear heights meet the design."
+        },
+        {
+          "t": "h3",
+          "text": "Plant room coordination"
+        },
+        {
+          "t": "p",
+          "text": "Plant rooms are tightly packed and unforgiving. We model equipment with manufacturer dimensions, connection points, service clearances and lifting routes, so that plant can be installed, maintained and replaced."
+        },
+        {
+          "t": "h3",
+          "text": "Penetrations and builder's work"
+        },
+        {
+          "t": "p",
+          "text": "We identify and coordinate openings in slabs, walls and shafts, including fire-rated penetrations, to avoid late coring and remedial works."
+        }
+      ]
+    },
+    {
+      "h2": "Standards and Good Practice",
+      "items": [
+        {
+          "t": "p",
+          "text": "Mechanical models are only useful if they reflect real-world requirements. We build and coordinate HVAC models with reference to UK practice, including:"
+        },
+        {
+          "t": "ul",
+          "items": [
+            "CIBSE guidance for system design and clearances",
+            "BESA DW/144 for sheet metal ductwork where fabrication detail is required",
+            "Approved Documents Part F (ventilation), Part L (energy efficiency) and Part B (fire safety)",
+            "BS EN ISO 19650 for information management"
+          ]
+        }
+      ]
+    },
+    {
+      "h2": "How Our Mechanical BIM Workflow Works",
+      "items": [
+        {
+          "t": "ol-list",
+          "items": [
+            {
+              "n": 1,
+              "text": "You share design drawings, schematics, equipment schedules and any existing models."
+            },
+            {
+              "n": 2,
+              "text": "We confirm the level of detail, software versions and coordination programme."
+            },
+            {
+              "n": 3,
+              "text": "We build or update the mechanical model and run internal checks."
+            },
+            {
+              "n": 4,
+              "text": "We coordinate with other disciplines through your federated model and agree resolutions."
+            },
+            {
+              "n": 5,
+              "text": "We issue coordinated models, drawings and schedules, then update them as the design develops."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "h2": "Typical Deliverables",
+      "items": [
+        {
+          "t": "table",
+          "rows": [
+            [
+              "Deliverable",
+              "Format",
+              "Purpose"
+            ],
+            [
+              "Mechanical Revit model",
+              "RVT, IFC, NWC",
+              "Federated coordination and design development"
+            ],
+            [
+              "HVAC plans, sections and details",
+              "PDF, DWG",
+              "Design and construction information"
+            ],
+            [
+              "Equipment, duct and pipe schedules",
+              "XLSX, PDF",
+              "Procurement, costing and installation"
+            ],
+            [
+              "Clash and coordination reports",
+              "PDF, BCF, XLSX",
+              "Issue tracking and resolution"
+            ],
+            [
+              "Plant room layouts and clearance checks",
+              "PDF, 3D views",
+              "Maintenance access and sign-off"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "h2": "When HVAC BIM Coordination Adds the Most Value",
+      "items": [
+        {
+          "t": "p",
+          "text": "HVAC BIM coordination is especially valuable where mechanical systems dominate the building services design. Typical examples include:"
+        },
+        {
+          "t": "ul",
+          "items": [
+            "Offices and commercial buildings with tight ceiling void constraints",
+            "Hospitals and laboratories with high ventilation rates and strict clearance requirements",
+            "Data centres and industrial buildings with large cooling and ventilation plant",
+            "Residential and mixed-use schemes with heat pumps, MVHR and communal heating networks"
+          ]
+        },
+        {
+          "t": "p",
+          "text": "In each case, resolving mechanical routes early protects both programme and design intent."
+        }
+      ]
+    },
+    {
+      "h2": "Why Choose The Lotus Roots for HVAC BIM",
+      "items": [
+        {
+          "t": "ul",
+          "items": [
+            "Mechanical modelling led by people who understand how HVAC systems are designed, installed and maintained",
+            "Models that are ready for coordination and, where needed, fabrication",
+            "Transparent issue tracking and predictable turnaround",
+            "Capacity that scales with your project, from a single floor to a full building"
+          ]
+        }
+      ]
+    },
+    {
+      "h2": "Start Your HVAC BIM Project",
+      "items": [
+        {
+          "t": "p",
+          "text": "Share your mechanical drawings, design stage and programme with The Lotus Roots, and we will provide a scope and quote. Contact us to discuss your HVAC modelling and coordination requirements."
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What is HVAC BIM coordination?",
+      "a": "HVAC BIM coordination is the process of checking and resolving conflicts between mechanical models (ductwork, pipework and plant) and other building models, so that systems fit, can be installed and remain accessible for maintenance."
+    },
+    {
+      "q": "What does mechanical modelling include?",
+      "a": "It includes 3D modelling of ductwork, pipework, plant, terminals and associated equipment, with sizes, systems, insulation and service clearances, as well as the drawings and schedules generated from the model."
+    },
+    {
+      "q": "How is BIM used by mechanical engineers?",
+      "a": "Mechanical engineers use BIM to design and visualise systems in 3D, coordinate with other disciplines, generate drawings and schedules from a single source and hand over equipment data."
+    },
+    {
+      "q": "Can you model from my schematics and design drawings?",
+      "a": "Yes. We build mechanical models from schematics, 2D layouts, equipment schedules and sketches, and raise queries where information is missing or inconsistent."
+    },
+    {
+      "q": "Do you provide fabrication-level HVAC models?",
+      "a": "Yes. Where required, we develop models to installation or fabrication detail so they can support shop drawings and prefabrication."
+    }
+  ]
+}

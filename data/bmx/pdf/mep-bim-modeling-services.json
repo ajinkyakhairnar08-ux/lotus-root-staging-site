@@ -1,0 +1,256 @@
+{
+  "n": 1,
+  "title": "MEP BIM Modeling Services (Hub Page)",
+  "spec": {
+    "url": "https://www.thelotusroots.co.uk/mep-bim-modeling-services/",
+    "slug": "/mep-bim-modeling-services/",
+    "primary": "MEP BIM Modeling Services",
+    "secondary": [
+      "MEP 3D Modeling",
+      "Revit MEP Modeling Services",
+      "MEP BIM modelling UK"
+    ],
+    "metaTitle": "MEP BIM Modeling Services UK | Revit MEP 3D Modeling",
+    "metaDescription": "Coordinated MEP BIM modeling and Revit MEP 3D modeling for UK projects. ISO 19650-aligned HVAC, electrical, plumbing and fire models. Get a quote.",
+    "h1": "MEP BIM Modeling Services for UK Construction Projects",
+    "schema": "Service + FAQPage + BreadcrumbList",
+    "internalLinks": "Link out to pages 2–9 from the scope section; link to BIM Services (page 10) from the intro.",
+    "words": "1,154"
+  },
+  "quick": "MEP BIM modeling services produce intelligent 3D models of a building's mechanical, electrical and plumbing systems, typically in Autodesk Revit. Those models are used to coordinate services, detect clashes, generate drawings and schedules, and cut rework on site. The Lotus Roots delivers MEP BIM models for UK consultants, contractors and developers, structured to BS EN ISO 19650.",
+  "sections": [
+    {
+      "h2": "What Are MEP BIM Modeling Services?",
+      "items": [
+        {
+          "t": "p",
+          "text": "MEP stands for mechanical, electrical and plumbing: the building services that keep a building heated, cooled, ventilated, lit, powered, drained and safe. MEP BIM modeling (written MEP BIM modelling in UK English) means building those systems as data-rich 3D objects rather than flat lines on a drawing. Every duct, pipe, cable tray, luminaire and valve carries size, material, system and manufacturer information that the project team can query, schedule and coordinate."
+        },
+        {
+          "t": "p",
+          "text": "The result is a single, shared representation of the services design. Designers can test layouts in three dimensions, contractors can plan installation, and clients receive an accurate asset record when the building completes."
+        }
+      ]
+    },
+    {
+      "h2": "Why UK Projects Need Accurate MEP 3D Modeling",
+      "items": [
+        {
+          "t": "p",
+          "text": "Building services are usually the most congested part of a UK project. Ceiling voids are getting shallower, plant is getting larger, and energy targets under Approved Document Part L are pushing more equipment, such as heat pumps, heat recovery units and renewables, into the same space. Coordinating all of this in 2D is slow and error-prone. MEP 3D modeling lets the team see conflicts, access problems and maintenance clearances long before ductwork, pipework and containment arrive on site."
+        },
+        {
+          "t": "p",
+          "text": "Many UK clients, particularly in the public sector, also ask for BIM to be delivered in line with BS EN ISO 19650 through their Employer's Information Requirements. A correctly structured MEP model supports that requirement and strengthens your tender or appointment."
+        },
+        {
+          "t": "p",
+          "text": "Well-built MEP BIM models help you to:"
+        },
+        {
+          "t": "ul",
+          "items": [
+            "Reduce clashes and RFIs between services and structure",
+            "Produce consistent plans, sections and schedules from a single model",
+            "Extract accurate quantities for cost planning and procurement",
+            "Plan prefabrication and installation sequencing with confidence",
+            "Deliver structured asset data, including COBie where required, at handover"
+          ]
+        }
+      ]
+    },
+    {
+      "h2": "Our MEP 3D Modeling and Revit MEP Modeling Scope",
+      "items": [
+        {
+          "t": "p",
+          "text": "Our Revit MEP modeling services cover every discipline and every stage of the project, from early coordination to construction-ready models."
+        },
+        {
+          "t": "h3",
+          "text": "Mechanical and HVAC modeling"
+        },
+        {
+          "t": "p",
+          "text": "Air handling units, ductwork, fan coil units, VRF systems, chilled and heating water pipework, heat pumps, plant rooms, risers and ventilation for car parks and kitchens, modelled to design intent with correct sizes, insulation and access zones."
+        },
+        {
+          "t": "h3",
+          "text": "Electrical modeling"
+        },
+        {
+          "t": "p",
+          "text": "Containment, cable tray and basket, distribution boards, switchgear, lighting, small power, fire alarm and data infrastructure, including routes through risers and plant areas."
+        },
+        {
+          "t": "h3",
+          "text": "Plumbing and public health modeling"
+        },
+        {
+          "t": "p",
+          "text": "Cold and hot water services, above-ground and below-ground drainage, rainwater, gas, pumps and tanks, with falls, vents and clearances modelled correctly."
+        },
+        {
+          "t": "h3",
+          "text": "Fire protection modeling"
+        },
+        {
+          "t": "p",
+          "text": "Sprinkler pipework and heads, wet and dry risers, hose reels and fire-stopping penetrations, coordinated with ceilings and other services."
+        }
+      ]
+    },
+    {
+      "h2": "Our Revit MEP Modeling Process",
+      "items": [
+        {
+          "t": "ol-list",
+          "items": [
+            {
+              "n": 1,
+              "text": "Briefing and BIM execution plan. We review your EIR, drawings and CAD or PDF information, then agree origin points, naming conventions, level of information need and responsibilities."
+            },
+            {
+              "n": 2,
+              "text": "Model set-up. We configure shared coordinates, worksets, families and parameters so the model drops cleanly into the federated model."
+            },
+            {
+              "n": 3,
+              "text": "Discipline modeling. Mechanical, electrical, public health and fire systems are modelled to the agreed level of detail."
+            },
+            {
+              "n": 4,
+              "text": "Internal quality checks. Each model is checked for modeling standards, parameter completeness and obvious clashes before release."
+            },
+            {
+              "n": 5,
+              "text": "Coordination and issue. Models are published to your common data environment, coordination issues are tracked, and revisions are turned around against an agreed schedule."
+            },
+            {
+              "n": 6,
+              "text": "Drawings, schedules and handover. We generate plans, sections, schedules and asset data from the model, and close out with an as-built update where required."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "h2": "Level of Detail by RIBA Plan of Work Stage",
+      "items": [
+        {
+          "t": "table",
+          "rows": [
+            [
+              "RIBA Stage",
+              "Typical MEP Model Content",
+              "Main Use"
+            ],
+            [
+              "Stage 2: Concept Design",
+              "Plant spaces, risers and main distribution routes",
+              "Early space planning and feasibility"
+            ],
+            [
+              "Stage 3: Spatial Coordination",
+              "Primary ductwork, pipework, containment and equipment with indicative sizes",
+              "Spatial coordination and design review"
+            ],
+            [
+              "Stage 4: Technical Design",
+              "Fully sized systems, support allowances, penetrations and access zones",
+              "Tender and construction information"
+            ],
+            [
+              "Stage 5: Manufacturing and Construction",
+              "Installation-level and fabrication-ready detail",
+              "Shop drawings, prefabrication and site coordination"
+            ],
+            [
+              "Stage 6: Handover",
+              "As-built geometry and asset data",
+              "O&M information and facilities management"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "h2": "What You Receive",
+      "items": [
+        {
+          "t": "ul",
+          "items": [
+            "Native Revit models (RVT) plus IFC or NWC exports for coordination",
+            "Coordination drawings, plans, sections and 3D views (PDF and DWG)",
+            "Equipment, duct, pipe and containment schedules",
+            "Clash reports and issue logs",
+            "Asset data, including COBie, where specified"
+          ]
+        }
+      ]
+    },
+    {
+      "h2": "Sectors We Support",
+      "items": [
+        {
+          "t": "p",
+          "text": "We model building services for commercial offices, residential and mixed-use developments, healthcare, education, retail, industrial and logistics buildings, and data centres."
+        }
+      ]
+    },
+    {
+      "h2": "Typical MEP Modeling Challenges We Help Solve",
+      "items": [
+        {
+          "t": "p",
+          "text": "Every project has its own constraints, but the same problems appear again and again. Shallow ceiling voids, undersized risers, late design changes and plant that does not fit its room are all far cheaper to fix in a model than on site. Our MEP modeling teams flag these issues early and propose practical alternatives, so decisions are made at design stage rather than during installation."
+        }
+      ]
+    },
+    {
+      "h2": "Why Choose The Lotus Roots for MEP BIM Modeling",
+      "items": [
+        {
+          "t": "ul",
+          "items": [
+            "Discipline-led modeling teams who understand how services are designed and installed, not just how to draw them",
+            "Models built to UK expectations, including BS EN ISO 19650 workflows and the British Standards relevant to each service",
+            "Clear communication, structured issue logs and predictable turnaround",
+            "Flexible engagement for a single package, a full project or overflow capacity"
+          ]
+        }
+      ]
+    },
+    {
+      "h2": "Get a Quote for MEP BIM Modeling",
+      "items": [
+        {
+          "t": "p",
+          "text": "Send us your drawings or model and tell us the project stage and programme. We will come back with a clear scope, timeline and price. Contact The Lotus Roots to discuss your project."
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What is the difference between MEP 3D modeling and MEP CAD drawings?",
+      "a": "MEP CAD drawings are 2D representations of services. MEP 3D modeling builds the systems as intelligent objects in a single model, so drawings, schedules and clash checks are generated from the same data and stay consistent as the design changes."
+    },
+    {
+      "q": "Do you work in Revit?",
+      "a": "Yes. Our Revit MEP modeling services are delivered in native Revit, with IFC and Navisworks (NWC) exports for coordination and federated models."
+    },
+    {
+      "q": "Can you model from 2D drawings or PDFs?",
+      "a": "Yes. We regularly build MEP models from 2D CAD, PDF drawings and marked-up sketches, and flag any gaps or inconsistencies we find in the source information."
+    },
+    {
+      "q": "Which UK standards do your MEP models follow?",
+      "a": "We work to BS EN ISO 19650 for information management, and to the British Standards, CIBSE guidance and Building Regulations relevant to each system."
+    },
+    {
+      "q": "How much do MEP BIM modeling services cost?",
+      "a": "Cost depends on floor area, the systems involved, the project stage and the level of detail required. We provide a clear quote once we have reviewed your drawings and brief."
+    }
+  ]
+}

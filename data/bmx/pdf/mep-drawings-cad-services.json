@@ -1,0 +1,284 @@
+{
+  "n": 9,
+  "title": "MEP Drawings and CAD Drawing Services",
+  "spec": {
+    "url": "https://www.thelotusroots.co.uk/mep-drawings-cad-services/",
+    "slug": "/mep-drawings-cad-services/",
+    "primary": "MEP CAD Drawings",
+    "secondary": [
+      "MEP drawings",
+      "CAD drawings services",
+      "MEP drafting services UK",
+      "Revit MEP drawings"
+    ],
+    "metaTitle": "MEP CAD Drawings & MEP Drafting Services UK",
+    "metaDescription": "MEP CAD drawings and CAD drawing services for UK consultants and contractors. HVAC, electrical and plumbing drawings from CAD or Revit. Get a quote.",
+    "h1": "MEP CAD Drawings and CAD Drawing Services",
+    "schema": "Service + FAQPage + BreadcrumbList",
+    "internalLinks": "Link to MEP BIM Modeling (page 1), Shop Drawings (page 8), Architectural Design (page 11).",
+    "words": "1,002"
+  },
+  "quick": "MEP drawings are technical drawings that show the layout, sizing and details of a building's mechanical, electrical and plumbing systems. They are produced in CAD or generated from a BIM model such as Revit. The Lotus Roots provides MEP CAD drawings and wider CAD drawing services for UK consultants, contractors and developers, from concept layouts to construction and as-built drawings.",
+  "sections": [
+    {
+      "h2": "What Are MEP Drawings?",
+      "items": [
+        {
+          "t": "p",
+          "text": "MEP drawings communicate how building services are arranged, sized and connected. They include plans, sections, elevations, schematics, riser diagrams and detail drawings, and they are used for design approval, tender, coordination, installation and handover. Clear, consistent drawings reduce questions on site and keep every trade working to the same information."
+        }
+      ]
+    },
+    {
+      "h2": "MEP CAD Drawings vs BIM-Generated Drawings",
+      "items": [
+        {
+          "t": "p",
+          "text": "MEP drawings can be produced in two main ways. Traditional 2D CAD drawings, typically in AutoCAD, are drawn line by line. BIM-generated drawings are produced as views of a 3D model, so plans, sections and schedules update together when the design changes."
+        },
+        {
+          "t": "table",
+          "rows": [
+            [
+              "",
+              "2D CAD Drawings",
+              "BIM-Generated Drawings"
+            ],
+            [
+              "Source",
+              "Drawn in AutoCAD as 2D geometry",
+              "Generated from a 3D Revit model"
+            ],
+            [
+              "Coordination",
+              "Manual overlay and checking",
+              "Clash detection in a federated model"
+            ],
+            [
+              "Updates",
+              "Each drawing updated individually",
+              "Changes flow through all views and schedules"
+            ],
+            [
+              "Best for",
+              "Smaller works, refurbishments, simple layouts",
+              "Complex, multi-discipline and fabrication projects"
+            ],
+            [
+              "Data",
+              "Limited information",
+              "Rich data for schedules, quantities and handover"
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "text": "Many UK projects use both. We can work in whichever format suits the project, and can convert legacy CAD into BIM models when a project needs to move to a 3D workflow."
+        }
+      ]
+    },
+    {
+      "h2": "Our MEP Drawing Services",
+      "items": [
+        {
+          "t": "h3",
+          "text": "Mechanical drawings"
+        },
+        {
+          "t": "p",
+          "text": "Ventilation and air conditioning layouts, heating and chilled water pipework, plant room layouts, schematics and sections."
+        },
+        {
+          "t": "h3",
+          "text": "Electrical drawings"
+        },
+        {
+          "t": "p",
+          "text": "Lighting layouts, small power and containment plans, distribution schematics, fire alarm and data layouts, and riser diagrams."
+        },
+        {
+          "t": "h3",
+          "text": "Plumbing and drainage drawings"
+        },
+        {
+          "t": "p",
+          "text": "Hot and cold water layouts, above-ground and below-ground drainage, rainwater drawings and riser diagrams."
+        },
+        {
+          "t": "h3",
+          "text": "Fire protection drawings"
+        },
+        {
+          "t": "p",
+          "text": "Sprinkler layouts, riser drawings and detection and alarm layouts."
+        },
+        {
+          "t": "h3",
+          "text": "Coordination and builder's work drawings"
+        },
+        {
+          "t": "p",
+          "text": "Combined services drawings, ceiling coordination plans and opening drawings for walls, slabs and shafts."
+        }
+      ]
+    },
+    {
+      "h2": "Wider CAD Drawing Services",
+      "items": [
+        {
+          "t": "p",
+          "text": "Beyond MEP, our CAD drawing services support the whole project team with:"
+        },
+        {
+          "t": "ul",
+          "items": [
+            "Architectural plans, elevations and sections",
+            "Layout and general arrangement drawings",
+            "As-built and measured survey drawings from site information",
+            "Conversion of PDF and hand-drawn information into editable CAD",
+            "Drawing updates, revisions and drawing register management",
+            "Fit-out and refurbishment drawings"
+          ]
+        }
+      ]
+    },
+    {
+      "h2": "Our Drawing Production Process",
+      "items": [
+        {
+          "t": "ol-list",
+          "items": [
+            {
+              "n": 1,
+              "text": "Brief and standards. We agree drawing standards, layers, line weights, title blocks, naming and revision conventions."
+            },
+            {
+              "n": 2,
+              "text": "Information review. We review your sketches, design markups, surveys and architectural backgrounds."
+            },
+            {
+              "n": 3,
+              "text": "Drawing production. Drawings are produced in AutoCAD or generated from a Revit model, depending on the project."
+            },
+            {
+              "n": 4,
+              "text": "Quality checks. Each set is checked for accuracy, completeness and consistency before issue."
+            },
+            {
+              "n": 5,
+              "text": "Issue and revisions. We issue in PDF and DWG, track revisions and respond to comments promptly."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "h2": "Drawing Standards and Formats",
+      "items": [
+        {
+          "t": "ul",
+          "items": [
+            "BS EN ISO 19650 naming and information management practice where required",
+            "Client or contractor templates, layer standards and title blocks",
+            "Deliverables in PDF and DWG, with Revit and IFC models where BIM is used",
+            "Drawing registers and revision control"
+          ]
+        }
+      ]
+    },
+    {
+      "h2": "Who We Support",
+      "items": [
+        {
+          "t": "p",
+          "text": "We work with MEP design consultants, mechanical and electrical contractors, architects, main contractors and developers. Whether you need a single set of drawings or an extended team that works to your standards, we can scale to suit your programme."
+        }
+      ]
+    },
+    {
+      "h2": "When to Choose CAD Drawings and When to Choose BIM",
+      "items": [
+        {
+          "t": "p",
+          "text": "The right format depends on the size and complexity of the project. As a rule of thumb:"
+        },
+        {
+          "t": "ul",
+          "items": [
+            "Choose 2D CAD for small refurbishments, simple layouts, tender sketches and projects where the client does not require a model.",
+            "Choose BIM-generated drawings for larger buildings, multi-discipline coordination, fabrication packages and projects where the client has set BIM requirements.",
+            "Combine both where a project starts in CAD but later needs coordination or prefabrication."
+          ]
+        }
+      ]
+    },
+    {
+      "h2": "How We Keep Drawings Accurate",
+      "items": [
+        {
+          "t": "ul",
+          "items": [
+            "Checking drawings against the design brief, markups and architectural backgrounds",
+            "Cross-checking schedules against plans and schematics",
+            "Using consistent templates, tags and symbols across every sheet",
+            "Maintaining drawing registers and clear revision clouds and notes"
+          ]
+        }
+      ]
+    },
+    {
+      "h2": "Drawing Packages We Commonly Produce",
+      "items": [
+        {
+          "t": "p",
+          "text": "Typical packages include ventilation and pipework layouts for tender, lighting and power layouts for installation, containment coordination plans, riser diagrams and builder's work drawings. We can also produce as-built sets at completion, so that clients receive accurate records to include in operation and maintenance information. Every set is reviewed against the brief before issue, which keeps site queries to a minimum and helps your team stay on programme with confidence in the information."
+        }
+      ]
+    },
+    {
+      "h2": "Why Choose The Lotus Roots for MEP Drawings",
+      "items": [
+        {
+          "t": "ul",
+          "items": [
+            "Drafters who understand building services, not just drawing tools",
+            "Flexibility to work in CAD or BIM, and to convert between them",
+            "Careful checking that reduces mistakes and site queries",
+            "Reliable turnaround and clear communication throughout"
+          ]
+        }
+      ]
+    },
+    {
+      "h2": "Request MEP Drawings or CAD Support",
+      "items": [
+        {
+          "t": "p",
+          "text": "Send The Lotus Roots your markups, sketches or models, along with your drawing standards and deadline. We will provide a scope and quote. Get in touch to discuss your drawing requirements."
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What are MEP drawings?",
+      "a": "MEP drawings are technical drawings showing the layout and details of mechanical, electrical and plumbing systems, including plans, sections, schematics and riser diagrams, used for design, coordination, installation and handover."
+    },
+    {
+      "q": "What is the difference between MEP CAD drawings and BIM drawings?",
+      "a": "MEP CAD drawings are drawn in 2D, while BIM drawings are generated from a 3D model. BIM drawings update together when the design changes and support clash detection and data extraction."
+    },
+    {
+      "q": "Do you convert PDFs or sketches into CAD drawings?",
+      "a": "Yes. We convert PDFs, scans and hand-drawn sketches into accurate, editable CAD drawings or BIM models."
+    },
+    {
+      "q": "Can you work to our CAD standards?",
+      "a": "Yes. We can work to your layers, line types, title blocks, naming conventions and revision procedures."
+    },
+    {
+      "q": "Which file formats do you deliver?",
+      "a": "We deliver PDF and DWG as standard, and Revit (RVT) and IFC files where a BIM workflow is used."
+    }
+  ]
+}

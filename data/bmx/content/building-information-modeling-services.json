@@ -1,0 +1,374 @@
+{
+  "meta": {
+    "title": null,
+    "description": null,
+    "keywords": null
+  },
+  "hero": {
+    "h1": "Building Information Modeling Services",
+    "sub": "Professional Building Information Modeling Services for Smarter Construction",
+    "leads": [
+      "We deliver advanced building information modeling services that transform how buildings are designed, constructed, and managed. Our BIM-driven workflows help architects, engineers, contractors, and developers eliminate errors, reduce costs, and bring their projects to life with precision."
+    ],
+    "ctas": [
+      {
+        "label": "Get BIM Support",
+        "href": ""
+      },
+      {
+        "label": "View Portfolio",
+        "href": ""
+      }
+    ]
+  },
+  "sections": [
+    {
+      "title": "Overview",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "In today's highly competitive and technically demanding construction industry, accurate planning, collaboration, and cost control are no longer optional — they are essential. At The Lotus Roots, we deliver advanced building information modeling services that transform how buildings are designed, constructed, and managed."
+        },
+        {
+          "t": "p",
+          "text": "Whether you are planning a residential, commercial, or industrial project, our building information modeling in construction solutions provide you with a complete digital representation of your building — before construction even begins. This allows every stakeholder to visualize, coordinate, and optimize the project from the earliest design phase to facility management."
+        }
+      ]
+    },
+    {
+      "title": "What Is Building Information Modeling (BIM)?",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Building Information Modeling (BIM) is a digital process that creates an intelligent 3D model of a building, containing detailed physical and functional information about every component of a structure. Unlike traditional 2D drawings, building information modeling construction delivers a data-rich model that integrates architecture, structure, and MEP systems into one coordinated platform."
+        },
+        {
+          "t": "p",
+          "text": "BIM allows project teams to simulate construction, analyze performance, detect conflicts, and manage building data throughout the project lifecycle. By using Autodesk building information modeling tools such as Revit and Navisworks, BIM professionals can create accurate, collaborative, and dynamic models that improve design quality, reduce risks, and support efficient construction."
+        }
+      ]
+    },
+    {
+      "title": "Why Choose Lotus Roots for BIM Services",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "We combine industry expertise, cutting-edge building information modelling BIM software, and a client-focused approach to deliver reliable BIM solutions across the UK and globally."
+        },
+        {
+          "t": "p",
+          "text": "We understand that every construction project is unique. That is why our building information modelling services are tailored to your specific requirements — whether you need conceptual BIM design, clash detection, or detailed as-built models. Our experienced BIM professionals ensure that your project is delivered with accuracy, compliance, and complete transparency."
+        },
+        {
+          "t": "list",
+          "items": [
+            "Highly skilled BIM engineers and modelers",
+            "Use of industry-leading Autodesk building information modeling software",
+            "Compliance with international BIM standards",
+            "Fast turnaround times and cost-effective solutions",
+            "End-to-end BIM support"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Our Building Information Modeling Services",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Comprehensive BIM solutions from concept to completion"
+        },
+        {
+          "t": "cards",
+          "items": [
+            {
+              "title": "Scan to BIM Services",
+              "text": "Convert laser scan or point cloud data into highly accurate 3D BIM models, ideal for renovation, refurbishment, and heritage projects.",
+              "features": [
+                "Point Cloud Processing",
+                "As-Built Capture",
+                "Heritage Projects",
+                "Renovation Support"
+              ]
+            },
+            {
+              "title": "Architectural BIM Modeling",
+              "text": "Intelligent architectural BIM models including walls, doors, windows, finishes, and layouts for clear visualization.",
+              "features": [
+                "Walls & Doors",
+                "Windows & Finishes",
+                "Floor Plans",
+                "Design Visualization"
+              ]
+            },
+            {
+              "title": "Structural BIM Modeling",
+              "text": "Detailed modeling of beams, columns, slabs, and foundations. Supporting structural analysis, fabrication, and coordination.",
+              "features": [
+                "Beams & Columns",
+                "Slabs & Foundations",
+                "Structural Analysis",
+                "Fabrication Support"
+              ]
+            },
+            {
+              "title": "MEP BIM Modeling",
+              "text": "Coordinated Mechanical, Electrical, and Plumbing models that improve system design and ensure correct fit within the building.",
+              "features": [
+                "Mechanical Systems",
+                "Electrical Design",
+                "Plumbing Layout",
+                "System Coordination"
+              ]
+            },
+            {
+              "title": "Clash Detection & Coordination",
+              "text": "Identify and resolve conflicts between disciplines before construction begins, preventing expensive on-site delays.",
+              "features": [
+                "Multi-discipline Check",
+                "Conflict Resolution",
+                "Pre-construction QA",
+                "Cost Prevention"
+              ]
+            },
+            {
+              "title": "4D & 5D BIM Services",
+              "text": "4D BIM integrates scheduling while 5D BIM adds cost data — allowing better planning, budgeting, and project control.",
+              "features": [
+                "4D Scheduling",
+                "5D Cost Data",
+                "Budget Management",
+                "Project Control"
+              ]
+            },
+            {
+              "title": "As-Built BIM Models",
+              "text": "Accurate as-built BIM models reflecting the final constructed building for maintenance and facility management.",
+              "features": [
+                "Final Condition Capture",
+                "Maintenance Ready",
+                "Facility Handover",
+                "Record Models"
+              ]
+            },
+            {
+              "title": "BIM for Facility Management",
+              "text": "BIM models providing essential building data to support long-term operations, maintenance, and asset management.",
+              "features": [
+                "Operations Support",
+                "Asset Management",
+                "Maintenance Planning",
+                "Lifecycle Data"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Industries We Serve with BIM Services",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Our building information modeling in construction solutions support a wide range of industries"
+        },
+        {
+          "t": "cards",
+          "items": [
+            {
+              "title": "Residential Construction",
+              "text": "Design, coordinate, and construct housing projects efficiently."
+            },
+            {
+              "title": "Commercial Buildings",
+              "text": "Optimized layouts and reduced construction risks for offices and retail."
+            },
+            {
+              "title": "Healthcare Facilities",
+              "text": "Precise coordination ensuring safety, compliance, and performance."
+            },
+            {
+              "title": "Industrial Projects",
+              "text": "Accurate BIM-based design and installation for factories and plants."
+            },
+            {
+              "title": "Educational Institutions",
+              "text": "Schools, colleges, and universities with minimal disruption."
+            },
+            {
+              "title": "Retail & Mixed-Use",
+              "text": "BIM-driven coordination and visualization for multi-use projects."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Benefits of Our BIM Services",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Measurable value at every project stage"
+        },
+        {
+          "t": "cards",
+          "items": [
+            {
+              "title": "Improved Design Accuracy",
+              "text": "Fewer errors and better decision-making"
+            },
+            {
+              "title": "Reduced Rework",
+              "text": "Conflicts are detected before construction"
+            },
+            {
+              "title": "Cost Control",
+              "text": "5D BIM allows real-time budget management"
+            },
+            {
+              "title": "Faster Delivery",
+              "text": "Efficient workflows and better coordination"
+            },
+            {
+              "title": "Enhanced Collaboration",
+              "text": "All stakeholders work from one shared model"
+            },
+            {
+              "title": "Sustainable Design",
+              "text": "BIM supports energy analysis and green building strategies"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Our BIM Workflow Process",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "A structured approach to ensure quality and consistency"
+        },
+        {
+          "t": "steps",
+          "items": [
+            {
+              "title": "Project Analysis",
+              "text": "Understanding scope, standards, and objectives"
+            },
+            {
+              "title": "Data Collection",
+              "text": "Architectural drawings, scans, and specifications"
+            },
+            {
+              "title": "3D BIM Modeling",
+              "text": "Creating coordinated digital models"
+            },
+            {
+              "title": "Clash Detection",
+              "text": "Identifying and resolving conflicts"
+            },
+            {
+              "title": "Model Validation",
+              "text": "Checking accuracy and compliance"
+            },
+            {
+              "title": "Final Delivery",
+              "text": "Providing BIM models in required formats"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "BIM Software and Standards We Use",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Industry-leading tools ensuring accuracy and compatibility"
+        },
+        {
+          "t": "chips",
+          "items": [
+            "Autodesk Revit",
+            "Autodesk Navisworks",
+            "AutoCAD",
+            "BIM 360",
+            "IFC Standards",
+            "COBie Standards"
+          ]
+        },
+        {
+          "t": "p",
+          "text": "By using Autodesk building information modeling, we ensure seamless coordination, data exchange, and project control across all disciplines."
+        }
+      ]
+    },
+    {
+      "title": "How BIM Improves Construction Projects",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Building information modeling in construction transforms how projects are delivered. BIM allows teams to simulate construction, detect problems early, and plan efficiently. This results in fewer delays, lower costs, and higher quality buildings."
+        },
+        {
+          "t": "p",
+          "text": "With building information modeling construction, stakeholders can visualize designs, review logistics, and collaborate in real time — making BIM an essential part of modern construction."
+        }
+      ]
+    },
+    {
+      "title": "BIM Services for the UK, USA, Europe & Worldwide",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "The Lotus Roots provides building information modelling services to clients across the UK, USA, Europe, and beyond. Our remote BIM workflows allow us to support global projects with the same level of accuracy and professionalism."
+        }
+      ]
+    },
+    {
+      "title": "Our Experience in BIM Services",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "We have successfully delivered BIM solutions for residential, commercial, healthcare, industrial, and infrastructure projects. Our expertise in Autodesk building information modeling ensures high-quality outputs that meet international standards."
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What are Building Information Modeling (BIM) services in construction?",
+      "a": "Building Information Modeling services in construction are digital services that create and manage a 3D data-rich model of a building to support planning, design, construction, and facility management. BIM services combine architectural, structural, and MEP data into one coordinated model, allowing teams to reduce errors, control costs, and improve collaboration throughout the project lifecycle."
+    },
+    {
+      "q": "How is building information modeling used in construction projects?",
+      "a": "Building information modeling in construction is used to design, visualize, coordinate, and simulate a project before and during construction. BIM allows contractors, architects, and engineers to detect clashes, plan schedules (4D BIM), manage costs (5D BIM), and ensure every building component fits together correctly before physical work begins."
+    },
+    {
+      "q": "What software is used for building information modeling (BIM)?",
+      "a": "The most widely used building information modelling BIM software is Autodesk Revit, along with Autodesk Navisworks, AutoCAD, and BIM 360. These Autodesk building information modeling tools allow professionals to create intelligent 3D models, perform clash detection, generate drawings, and manage construction data in one integrated platform."
+    },
+    {
+      "q": "What are the benefits of building information modeling in construction?",
+      "a": "The main benefits of building information modeling construction include improved design accuracy, reduced rework, better cost control, faster project delivery, and enhanced team collaboration. BIM also helps improve sustainability, safety, and long-term facility management by providing a complete digital record of the building."
+    },
+    {
+      "q": "What is the difference between BIM modeling and traditional 2D drafting?",
+      "a": "Traditional 2D drafting shows separate drawings, while building information modeling services create a single intelligent 3D model that contains real-time building data. BIM automatically updates all views when changes are made, reducing errors and making it far more efficient and accurate than traditional CAD drawings."
+    }
+  ],
+  "cta": {
+    "title": "Get Expert Building Information Modeling Services Today",
+    "text": "If you are looking for reliable, cost-effective, and high-quality building information modeling services, The Lotus Roots is your trusted partner. Let our BIM experts help you plan, coordinate, and deliver your construction project with confidence.",
+    "buttons": [
+      {
+        "label": "Contact Us Today",
+        "href": ""
+      },
+      {
+        "label": "Back to Engineering Services",
+        "href": ""
+      }
+    ]
+  }
+}

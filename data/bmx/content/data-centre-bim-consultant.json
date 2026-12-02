@@ -1,0 +1,250 @@
+{
+  "meta": {
+    "title": "Data Centre BIM Consultant UK | MEP BIM & Coordination",
+    "description": "Data centre BIM consultant for UK projects. MEP modeling, coordination and clash detection for power, cooling and white space. Request a consultation.",
+    "keywords": [
+      "BIM Consultant Data Center",
+      "data centre BIM consultant UK",
+      "data center BIM modeling",
+      "data centre MEP coordination"
+    ]
+  },
+  "spec": {
+    "primary": "BIM Consultant Data Center",
+    "secondary": [
+      "data centre BIM consultant UK",
+      "data center BIM modeling",
+      "data centre MEP coordination"
+    ],
+    "h1": "BIM Consultant for Data Centres in the UK",
+    "words": "1,009"
+  },
+  "hero": {
+    "h1": "BIM Consultant for Data Centres in the UK",
+    "sub": "",
+    "leads": [
+      "A data centre BIM consultant provides modeling, coordination and information management for data centre projects, where dense power, cooling and cabling systems must be designed, installed and maintained with very little room for error. The Lotus Roots supports UK data centre designers, contractors and operators with MEP BIM modeling, clash detection and structured project information."
+    ],
+    "ctas": []
+  },
+  "sections": [
+    {
+      "title": "What Does a Data Centre BIM Consultant Do?",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "A BIM consultant for data centres manages how project information is created, shared and coordinated across disciplines. For a data centre (known in some markets as a data center), that means coordinating electrical distribution, cooling, fire protection, structure and architecture in a model that reflects what will actually be built."
+        },
+        {
+          "t": "p",
+          "text": "Data centres are among the most service-intensive buildings. Power chains, cooling plant, containment, pipework and white space layouts all occupy the same constrained volumes, and the cost of delay or rework is high. BIM gives the project team a reliable way to plan, test and sequence the work."
+        }
+      ]
+    },
+    {
+      "title": "Why BIM Is Critical for Data Centre Projects",
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "Density: electrical rooms, UPS and battery areas, generators, chillers, CRAH or CRAC units, and cable routes compete for space.",
+            "Resilience: redundancy strategies such as N+1 and 2N require clear, separated routes that must be verified in the model.",
+            "Speed: programmes are tight, and repeatable modules benefit from reliable, reusable models.",
+            "Scalability: phased expansion requires clear records of what exists and what is planned.",
+            "Operations: operators need accurate asset data to manage and maintain systems over their lifetime."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Our Data Centre BIM Services",
+      "blocks": [
+        {
+          "t": "cards",
+          "items": [
+            {
+              "title": "Electrical and power modeling",
+              "text": "Main switchrooms, LV and MV distribution, UPS, battery rooms, generators, busbar and containment, modelled with separation, access and maintenance clearances for resilient power paths."
+            },
+            {
+              "title": "Mechanical and cooling modeling",
+              "text": "Chillers, dry coolers, CRAH and CRAC units, chilled water pipework, ventilation and, where required, liquid cooling distribution, coordinated with white space layouts and structural constraints."
+            },
+            {
+              "title": "Fire protection and detection",
+              "text": "Gas suppression, sprinkler or water mist systems, early warning smoke detection and associated pipework and devices, coordinated with ceilings, floors and cable routes."
+            },
+            {
+              "title": "White space, racks and containment",
+              "text": "Rack layouts, aisle containment, overhead and underfloor cable routes and structured cabling infrastructure."
+            },
+            {
+              "title": "Federated coordination and clash detection",
+              "text": "Coordination of architectural, structural and MEP models, with clearance checks for equipment access, maintenance and replacement."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Information Management and Handover",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "A data centre BIM consultant also helps projects meet client information requirements. We support BS EN ISO 19650-aligned workflows, including BIM execution plans, model naming and parameter standards, common data environment structures and structured asset data for handover. Clean asset data, including equipment tags, locations and specifications, supports commissioning and long-term operations."
+        }
+      ]
+    },
+    {
+      "title": "How We Work With Data Centre Teams",
+      "blocks": [
+        {
+          "t": "steps",
+          "items": [
+            {
+              "title": "Requirements review",
+              "text": "We study the client brief, design standards and any Employer's Information Requirements."
+            },
+            {
+              "title": "BIM execution planning",
+              "text": "We agree model structure, parameters, levels of detail and responsibilities."
+            },
+            {
+              "title": "Modeling and coordination",
+              "text": "We build and coordinate MEP models for each module, hall or phase."
+            },
+            {
+              "title": "Repeatable templates",
+              "text": "We create reusable families and templates to speed up repeated halls and future phases."
+            },
+            {
+              "title": "Quality assurance",
+              "text": "We check models for consistency, completeness and compliance with the project standards."
+            },
+            {
+              "title": "Handover",
+              "text": "We deliver as-built models and structured asset data to the operator."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Data Centre Standards We Align With",
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "BS EN 50600 series for data centre facilities and infrastructure",
+            "Uptime Institute Tier concepts for resilience, where specified by the client",
+            "BS 7671 for electrical installations",
+            "BS EN ISO 19650 for information management",
+            "Building Regulations and fire safety guidance, including Approved Document B"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Typical Deliverables",
+      "blocks": [
+        {
+          "t": "table",
+          "head": [
+            "Deliverable",
+            "Description"
+          ],
+          "rows": [
+            [
+              "Federated MEP and structural model",
+              "Coordinated model for each hall, floor or phase"
+            ],
+            [
+              "Clash and clearance reports",
+              "Verified access, maintenance and separation requirements"
+            ],
+            [
+              "Power and cooling layouts",
+              "Drawings and schedules generated from the model"
+            ],
+            [
+              "BIM execution plan inputs",
+              "Standards, naming, parameters and responsibility matrices"
+            ],
+            [
+              "As-built model and asset data",
+              "Handover information for operations and facilities management"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Challenges Specific to Data Centre Projects",
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "Very high power and cooling density in compact plant spaces",
+            "Strict separation of redundant power and cooling paths",
+            "Long-lead equipment whose dimensions and connections must be confirmed early",
+            "Fast programmes where modules and halls are repeated across phases"
+          ]
+        },
+        {
+          "t": "p",
+          "text": "A BIM consultant helps the team identify these risks at design stage, verify them in a federated model and keep information consistent as the project grows."
+        }
+      ]
+    },
+    {
+      "title": "Supporting Commissioning and Operations",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Data centre operators rely on accurate records. Structured equipment tags, locations and specifications in the model give commissioning teams and facilities managers a dependable reference, and make future upgrades, expansions and replacements easier to plan without disrupting live systems."
+        }
+      ]
+    },
+    {
+      "title": "Why Choose The Lotus Roots as Your Data Centre BIM Consultant",
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "MEP-led modeling and coordination experience that suits service-dense buildings",
+            "Templates and workflows designed for repeatable halls and phased delivery",
+            "Structured information that supports construction, commissioning and operations",
+            "Responsive communication that keeps pace with data centre programmes"
+          ]
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What is a BIM consultant for data centres?",
+      "a": "A data centre BIM consultant manages modeling, coordination and project information for data centre projects, ensuring that power, cooling, fire protection and structural systems are coordinated and documented for construction and operation."
+    },
+    {
+      "q": "Why is BIM important for data centres?",
+      "a": "Data centres are dense with services and have high resilience requirements. BIM helps teams coordinate systems, verify separation and access, speed up repeatable designs and hand over accurate asset data."
+    },
+    {
+      "q": "Do you model electrical and cooling systems for data centres?",
+      "a": "Yes. We model power distribution, UPS and battery areas, generators, chilled water and ventilation systems, plus containment and fire protection, and coordinate them in a federated model."
+    },
+    {
+      "q": "Can you support phased data centre expansion?",
+      "a": "Yes. We build reusable templates and structured models that make it easier to design, coordinate and document successive halls or phases."
+    },
+    {
+      "q": "Do you work to ISO 19650?",
+      "a": "Yes. We support BS EN ISO 19650-aligned information management, including BIM execution plans, common data environment workflows and structured handover data."
+    }
+  ],
+  "cta": {
+    "title": "Speak to a Data Centre BIM Specialist",
+    "text": "Tell The Lotus Roots about your data centre project, your phasing and your information requirements. We will propose a BIM approach and a price. Contact us to arrange a conversation.",
+    "buttons": []
+  }
+}

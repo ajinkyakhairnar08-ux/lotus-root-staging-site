@@ -1,0 +1,391 @@
+{
+  "n": 11,
+  "title": "Architectural Design Services",
+  "spec": {
+    "url": "https://www.thelotusroots.co.uk/architectural-design-services/",
+    "slug": "/architectural-design-services/",
+    "primary": "Architectural Design Services",
+    "secondary": [
+      "architectural drawing services UK",
+      "architectural BIM modeling",
+      "architectural CAD drafting"
+    ],
+    "metaTitle": "Architectural Design Services UK | BIM & CAD Drawings",
+    "metaDescription": "Architectural design services for UK projects: concept layouts, planning and technical drawings, and architectural BIM models. Request a quote today.",
+    "h1": "Architectural Design Services for UK Projects",
+    "schema": "Service + FAQPage + BreadcrumbList",
+    "internalLinks": "Link to BIM Services (page 10), MEP BIM Modeling (page 1), MEP Drawings and CAD (page 9).",
+    "words": "1,009"
+  },
+  "quick": "Architectural design services turn a project brief into spatial layouts, drawings and models that can be approved, priced and built. They cover concept design, planning and technical drawings, and architectural BIM models. The Lotus Roots provides architectural design, drawing and BIM modeling support for UK developers, contractors and design teams, coordinated with MEP and structural information.",
+  "sections": [
+    {
+      "h2": "What Are Architectural Design Services?",
+      "items": [
+        {
+          "t": "p",
+          "text": "Architectural design services take a project from an idea to a buildable design. They define how a building looks, how spaces are arranged, how people move through it and how it is put together. The output ranges from sketches and layouts through to planning drawings, technical drawings and 3D models."
+        },
+        {
+          "t": "p",
+          "text": "Good architectural design does not exist in isolation. Structure, building services, fire safety and cost all shape the final design, which is why we develop architectural information in a coordinated BIM environment alongside the other disciplines."
+        }
+      ]
+    },
+    {
+      "h2": "Our Architectural Design Services",
+      "items": [
+        {
+          "t": "h3",
+          "text": "Concept design and space planning"
+        },
+        {
+          "t": "p",
+          "text": "Layout options, massing studies, area schedules and early 3D views that help clients and stakeholders test ideas before committing to detailed design."
+        },
+        {
+          "t": "h3",
+          "text": "Planning application drawings"
+        },
+        {
+          "t": "p",
+          "text": "Existing and proposed plans, elevations and sections prepared to the standard expected by UK local planning authorities, together with site and location plans."
+        },
+        {
+          "t": "h3",
+          "text": "Technical design and construction drawings"
+        },
+        {
+          "t": "p",
+          "text": "Detailed plans, sections, elevations, wall build-ups, door and window schedules, and construction details that contractors can price and build from."
+        },
+        {
+          "t": "h3",
+          "text": "Architectural BIM modeling"
+        },
+        {
+          "t": "p",
+          "text": "Architectural Revit models containing walls, floors, roofs, openings, finishes and room data, ready to be coordinated with structural and MEP models."
+        },
+        {
+          "t": "h3",
+          "text": "Fit-out, refurbishment and as-built drawings"
+        },
+        {
+          "t": "p",
+          "text": "Layouts and drawings for interior fit-outs, refurbishments and change-of-use projects, along with as-built drawings produced from surveys and site information."
+        },
+        {
+          "t": "h3",
+          "text": "Scan to BIM and survey conversion"
+        },
+        {
+          "t": "p",
+          "text": "Architectural models of existing buildings produced from point cloud data, measured surveys or legacy drawings."
+        }
+      ]
+    },
+    {
+      "h2": "Why Architectural Design and MEP Coordination Belong Together",
+      "items": [
+        {
+          "t": "p",
+          "text": "Ceiling heights, riser sizes, plant rooms and openings are architectural decisions that depend on building services. When the architectural model is developed alongside MEP information, the team avoids late changes such as enlarged risers, lowered ceilings or relocated plant."
+        },
+        {
+          "t": "p",
+          "text": "Because The Lotus Roots also provides MEP BIM modeling and clash detection, clients can benefit from architectural and services information that is developed together and checked in the same model."
+        }
+      ]
+    },
+    {
+      "h2": "Our Design and Drawing Process",
+      "items": [
+        {
+          "t": "ol-list",
+          "items": [
+            {
+              "n": 1,
+              "text": "Brief and information gathering. We review the brief, site information, surveys, constraints and any existing drawings."
+            },
+            {
+              "n": 2,
+              "text": "Concept and layout. We develop layouts, area schedules and options for review."
+            },
+            {
+              "n": 3,
+              "text": "Design development. We refine the design, coordinating with structural and building services information."
+            },
+            {
+              "n": 4,
+              "text": "Drawing and model production. We produce planning, technical and construction information from a coordinated model or CAD files."
+            },
+            {
+              "n": 5,
+              "text": "Review and issue. We incorporate comments, issue revisions and maintain drawing registers."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "h2": "Typical Deliverables",
+      "items": [
+        {
+          "t": "table",
+          "rows": [
+            [
+              "Deliverable",
+              "Format"
+            ],
+            [
+              "Concept layouts and area schedules",
+              "PDF, DWG"
+            ],
+            [
+              "Planning drawings",
+              "PDF, DWG"
+            ],
+            [
+              "Technical and construction drawings",
+              "PDF, DWG"
+            ],
+            [
+              "Architectural BIM model",
+              "RVT, IFC"
+            ],
+            [
+              "Door, window and finish schedules",
+              "XLSX, PDF"
+            ],
+            [
+              "As-built and survey drawings",
+              "PDF, DWG, RVT"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "h2": "Standards and Regulations We Work Around",
+      "items": [
+        {
+          "t": "ul",
+          "items": [
+            "Building Regulations Approved Documents, including Parts B (fire safety), L (energy), M (access) and F (ventilation)",
+            "RIBA Plan of Work 2020 stages for design development and information",
+            "BS EN ISO 19650 for information management and BIM delivery",
+            "Client, contractor or local authority drawing and submission requirements"
+          ]
+        },
+        {
+          "t": "p",
+          "text": "Where a project requires a registered architect for statutory or planning responsibility, we work alongside them to produce drawings, models and supporting information."
+        }
+      ]
+    },
+    {
+      "h2": "Sectors We Support",
+      "items": [
+        {
+          "t": "p",
+          "text": "We provide architectural design and drawing support for residential developments, commercial offices, retail and hospitality fit-outs, education, healthcare and industrial buildings."
+        }
+      ]
+    },
+    {
+      "h2": "Typical Architectural Projects We Support",
+      "items": [
+        {
+          "t": "ul",
+          "items": [
+            "Residential schemes, extensions and conversions",
+            "Commercial office fit-outs and refurbishments",
+            "Retail, restaurant and hospitality layouts",
+            "Education and healthcare layouts and refurbishments",
+            "Industrial, warehouse and logistics buildings"
+          ]
+        }
+      ]
+    },
+    {
+      "h2": "Designing for Regulations and Sustainability",
+      "items": [
+        {
+          "t": "p",
+          "text": "UK projects must meet increasingly demanding energy, overheating, access and fire safety expectations. We design and draw with these requirements in mind, coordinating wall build-ups, glazing, ventilation routes and plant space with the wider design team. Early coordination makes it easier to meet Building Regulations without compromising the design."
+        }
+      ]
+    },
+    {
+      "h2": "Coordinated Information From Concept to Construction",
+      "items": [
+        {
+          "t": "p",
+          "text": "Architectural information is used by every other discipline, so accuracy matters. We keep drawings, schedules and models consistent as the design develops, and issue clearly numbered revisions so that structural engineers, MEP designers and contractors always work from the latest layout. This reduces queries during construction and gives the client a more reliable record of the design."
+        },
+        {
+          "t": "p",
+          "text": "Whether you need a single set of drawings or a continuing design support team, we adapt to your standards, software and programme, and keep communication clear throughout. Clear, organised drawing sets also make planning and building control submissions smoother, with fewer requests for clarification."
+        }
+      ]
+    },
+    {
+      "h2": "Why Choose The Lotus Roots for Architectural Design Services",
+      "items": [
+        {
+          "t": "ul",
+          "items": [
+            "Architectural information developed with MEP and structural coordination in mind",
+            "Flexible working in AutoCAD or Revit, to your standards and templates",
+            "Clear communication and organised revisions",
+            "One team that can support design, drawings, BIM and coordination"
+          ]
+        }
+      ]
+    },
+    {
+      "h2": "Request an Architectural Design Quote",
+      "items": [
+        {
+          "t": "p",
+          "text": "Share your brief, site information and programme with The Lotus Roots. We will review the details and respond with a proposed scope and price. Contact us to get started."
+        }
+      ]
+    },
+    {
+      "h2": "Heading structure",
+      "items": [
+        {
+          "t": "ul",
+          "items": [
+            "Each page has one H1, shown in the page specification and at the top of the page content.",
+            "In this document, \"Heading 2\" is an H2 on the website and \"Heading 3\" is an H3. Please keep the heading order exactly as written.",
+            "Page titles beginning \"Page 1:\", \"Page 2:\" and so on in this document are labels for reference only and are not part of the website copy."
+          ]
+        }
+      ]
+    },
+    {
+      "h2": "Meta data",
+      "items": [
+        {
+          "t": "ul",
+          "items": [
+            "Use the meta title and meta description exactly as supplied. Titles are kept within roughly 60 characters and descriptions within roughly 160 characters so they display fully in search results.",
+            "Set a self-referencing canonical URL on every page.",
+            "Add Open Graph and Twitter card tags using the meta title and description, plus a relevant featured image for each page."
+          ]
+        }
+      ]
+    },
+    {
+      "h2": "Structured data (schema markup)",
+      "items": [
+        {
+          "t": "ul",
+          "items": [
+            "Service schema on every page: name, description, provider (The Lotus Roots), areaServed (United Kingdom) and the page URL.",
+            "FAQPage schema on every page, using the questions and answers in the FAQ section word for word.",
+            "BreadcrumbList schema on every page, in the format Home > Services > Page name.",
+            "Organization schema sitewide: business name, URL, logo, contact details and social profiles."
+          ]
+        }
+      ]
+    },
+    {
+      "h2": "URL and navigation",
+      "items": [
+        {
+          "t": "ul",
+          "items": [
+            "Use the slugs exactly as listed, lowercase with hyphens and a trailing slash.",
+            "Add all pages to the main navigation under a Services menu, with the BIM Services and MEP BIM Modeling pages as the top items.",
+            "Add contextual internal links between pages as listed in the internal links row of each page specification and in the site structure table. Use descriptive anchor text, not \"click here\".",
+            "Add all pages to the XML sitemap and submit it in Google Search Console."
+          ]
+        }
+      ]
+    },
+    {
+      "h2": "Conversion elements",
+      "items": [
+        {
+          "t": "ul",
+          "items": [
+            "Place a visible \"Get a Quote\" button in the header and again after the introduction on each page.",
+            "Add an enquiry form near the end of each page. Suggested fields: name, email, phone, company, project type, project stage, message and file upload for drawings.",
+            "Add a click-to-call and email link in the header or footer.",
+            "Track form submissions and button clicks as conversions in Google Analytics 4."
+          ]
+        }
+      ]
+    },
+    {
+      "h2": "Images and media",
+      "items": [
+        {
+          "t": "ul",
+          "items": [
+            "Add at least one relevant image or diagram per page, such as a Revit model screenshot, clash detection view or plant room render, using the project examples the business is able to share.",
+            "Write descriptive alt text including the topic naturally, for example \"Revit MEP model of a plant room showing ductwork and pipework\".",
+            "Compress images, use modern formats such as WebP and lazy-load images below the fold."
+          ]
+        }
+      ]
+    },
+    {
+      "h2": "Performance and accessibility",
+      "items": [
+        {
+          "t": "ul",
+          "items": [
+            "Pages should be mobile-first, load quickly and meet Core Web Vitals thresholds.",
+            "Tables should scroll horizontally inside their own container on small screens.",
+            "Use readable font sizes, sufficient colour contrast and semantic HTML for lists and tables."
+          ]
+        }
+      ]
+    },
+    {
+      "h2": "Suggested additions after launch",
+      "items": [
+        {
+          "t": "p",
+          "text": "These items strengthen trust and visibility, and can be added as soon as the material is available:"
+        },
+        {
+          "t": "ul",
+          "items": [
+            "Project case studies and testimonials linked from each relevant service page.",
+            "Team profiles and professional credentials, such as software certifications and BIM qualifications.",
+            "A sample model, drawing or clash report for download in exchange for an enquiry.",
+            "Google Business Profile and consistent business listings, to support local and map-based search."
+          ]
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What do architectural design services include?",
+      "a": "They typically include concept design, space planning, planning drawings, technical and construction drawings, and architectural BIM models, along with schedules and supporting information."
+    },
+    {
+      "q": "Can you produce planning application drawings?",
+      "a": "Yes. We prepare existing and proposed plans, elevations, sections and site plans to the standard expected for UK planning submissions."
+    },
+    {
+      "q": "Do you work in Revit or AutoCAD?",
+      "a": "Both. We produce architectural information in AutoCAD or as Revit BIM models, depending on the project and your requirements."
+    },
+    {
+      "q": "Can you coordinate architectural drawings with MEP design?",
+      "a": "Yes. Because we also provide MEP BIM modeling and clash detection, architectural and services information can be developed and checked together."
+    },
+    {
+      "q": "Can you create drawings of existing buildings?",
+      "a": "Yes. We produce as-built and existing building drawings and models from surveys, point cloud data, PDFs and site measurements. Developer Notes and Technical SEO Guidelines"
+    }
+  ]
+}

@@ -1,0 +1,261 @@
+{
+  "meta": {
+    "title": "Plumbing BIM Modeling Services UK | Public Health BIM",
+    "description": "Plumbing BIM modeling for UK projects: water services, drainage and rainwater modelled in Revit with correct falls and clearances. Request a quote.",
+    "keywords": [
+      "Plumbing BIM Modeling Services",
+      "plumbing BIM modelling UK",
+      "public health BIM modeling",
+      "drainage BIM modeling"
+    ]
+  },
+  "spec": {
+    "primary": "Plumbing BIM Modeling Services",
+    "secondary": [
+      "plumbing BIM modelling UK",
+      "public health BIM modeling",
+      "drainage BIM modeling"
+    ],
+    "h1": "Plumbing BIM Modeling Services for UK Projects",
+    "words": "1,032"
+  },
+  "hero": {
+    "h1": "Plumbing BIM Modeling Services for UK Projects",
+    "sub": "",
+    "leads": [
+      "Plumbing BIM modeling creates 3D models of water supply, hot water, drainage, rainwater and gas systems, with accurate pipe sizes, falls, fittings and clearances. It allows plumbing and public health services to be coordinated with structure and other trades before installation. The Lotus Roots provides plumbing BIM modeling services for UK designers, contractors and developers."
+    ],
+    "ctas": []
+  },
+  "sections": [
+    {
+      "title": "What Are Plumbing BIM Modeling Services?",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Plumbing BIM modeling, often called public health modeling in the UK, represents every part of a building's water and drainage infrastructure as intelligent 3D objects. Pipes, fittings, valves, tanks, pumps, sanitaryware and drainage components are modelled with their size, material, system type and connection data."
+        },
+        {
+          "t": "p",
+          "text": "Gravity drainage is the most unforgiving part of plumbing design. Falls cannot be \"adjusted\" on site without consequences, and drainage routes compete for the same ceiling voids and risers as ductwork and containment. Modelling these systems in 3D shows immediately whether the design works."
+        }
+      ]
+    },
+    {
+      "title": "Why Plumbing Coordination Matters in the UK",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "UK plumbing and drainage installations must comply with the Water Supply (Water Fittings) Regulations 1999, Building Regulations including Approved Documents G and H, and good practice guidance for water safety, including controlling Legionella risk. Meeting these requirements is easier when pipework layouts, dead legs, access points and clearances can be reviewed in a coordinated model."
+        },
+        {
+          "t": "p",
+          "text": "Plumbing BIM modeling helps teams to:"
+        },
+        {
+          "t": "list",
+          "items": [
+            "Confirm drainage falls and invert levels before pipework is ordered",
+            "Avoid clashes between soil and waste pipes, structure and ductwork",
+            "Plan risers, ducts and wall build-ups early",
+            "Check access to valves, cleaning eyes and pumps",
+            "Produce accurate pipe and fitting quantities for procurement"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Our Plumbing and Public Health Modeling Scope",
+      "blocks": [
+        {
+          "t": "cards",
+          "items": [
+            {
+              "title": "Cold and hot water services",
+              "text": "Cold water storage, boosted supplies, hot water generation, calorifiers, heat interface units, secondary circulation, valves, insulation and supports allowances, modelled for coordination and installation planning."
+            },
+            {
+              "title": "Above-ground drainage and soil and waste",
+              "text": "Soil and vent stacks, branch connections, waste pipework, air admittance valves and access points, modelled with correct gradients and clearances."
+            },
+            {
+              "title": "Below-ground drainage",
+              "text": "Foul and surface water drainage, manholes, chambers, inspection points and connections to the public sewer, coordinated with foundations and external works."
+            },
+            {
+              "title": "Rainwater and siphonic systems",
+              "text": "Roof outlets, rainwater pipes, gutters and siphonic drainage, coordinated with roof structure and adjacent services."
+            },
+            {
+              "title": "Gas, pumps and plant",
+              "text": "Gas distribution pipework, booster sets, sump pumps, tanks and associated plant rooms, with maintenance and replacement clearances."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Our Plumbing BIM Process",
+      "blocks": [
+        {
+          "t": "steps",
+          "items": [
+            {
+              "title": "Brief and information review",
+              "text": "We review schematics, layouts, sanitary schedules and architectural and structural models."
+            },
+            {
+              "title": "Set-up",
+              "text": "We agree pipe systems, naming, parameters, levels of detail and falls criteria."
+            },
+            {
+              "title": "Modeling",
+              "text": "We build water and drainage systems with correct sizing, slopes, fittings and insulation."
+            },
+            {
+              "title": "Coordination",
+              "text": "We test pipework against structure and other services, and resolve conflicts with the project team."
+            },
+            {
+              "title": "Drawings and schedules",
+              "text": "We produce plans, sections, riser diagrams, schedules and quantities from the model."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Plumbing Model Content by Stage",
+      "blocks": [
+        {
+          "t": "table",
+          "head": [
+            "Stage",
+            "What Is Modelled",
+            "Outcome"
+          ],
+          "rows": [
+            [
+              "Early design",
+              "Riser locations, plant rooms and main drainage routes",
+              "Space allowances and feasibility"
+            ],
+            [
+              "Coordinated design",
+              "Primary pipework and drainage with indicative sizes and falls",
+              "Clash resolution with structure and services"
+            ],
+            [
+              "Technical design",
+              "Fully sized systems, fittings, valves and sanitaryware connections",
+              "Tender and construction information"
+            ],
+            [
+              "Construction",
+              "Installation detail, supports and builder's work",
+              "Shop drawings and prefabrication"
+            ],
+            [
+              "Handover",
+              "As-built pipework and asset data",
+              "O&M and FM information"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Standards and Guidance We Reference",
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "BS EN 806 for drinking water installations inside buildings",
+            "BS EN 12056 for gravity drainage systems inside buildings",
+            "Building Regulations Approved Documents G (sanitation, hot water safety and water efficiency) and H (drainage and waste disposal)",
+            "Water Supply (Water Fittings) Regulations 1999",
+            "HSE guidance on Legionella control (L8) and HTM 04-01 for healthcare water systems, where relevant",
+            "BS EN ISO 19650 for information management"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Sectors We Support",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Our plumbing BIM modeling services support residential and mixed-use schemes, commercial offices, hotels, healthcare, education, laboratories and industrial buildings, where plumbing and drainage layouts are often complex and heavily serviced."
+        }
+      ]
+    },
+    {
+      "title": "Common Plumbing and Drainage Coordination Challenges",
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "Soil and waste stacks that clash with structure, ductwork or partitions",
+            "Insufficient void depth for drainage falls above ceilings",
+            "Risers and service ducts that are too small once all pipework, insulation and access are modelled",
+            "Dead legs, poor access to valves and insufficient clearance around tanks and pumps"
+          ]
+        },
+        {
+          "t": "p",
+          "text": "Resolving these in the model avoids expensive changes to drainage levels and wall build-ups once construction is under way. On residential and mixed-use schemes, where repeated bathroom and kitchen layouts stack vertically, a coordinated plumbing model also makes repeated floors quicker to produce and check."
+        }
+      ]
+    },
+    {
+      "title": "Models That Support Water Safety",
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Water safety depends on good layouts: short branches, no dead legs and easy access to valves and outlets. A coordinated plumbing model makes these issues visible early and gives the team a clear record of the installed system for future inspection and maintenance."
+        }
+      ]
+    },
+    {
+      "title": "Why Choose The Lotus Roots for Plumbing BIM Modeling",
+      "blocks": [
+        {
+          "t": "list",
+          "items": [
+            "Public health modeling carried out by people who understand falls, venting and installation practice",
+            "Models that are ready for coordination and for generating drawings and schedules",
+            "Clear query logs when information is missing or inconsistent",
+            "Dependable turnaround for design teams and contractors"
+          ]
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What is plumbing BIM modeling?",
+      "a": "Plumbing BIM modeling is the creation of 3D models of water supply, hot water, drainage, rainwater and gas systems, with accurate sizes, falls and fittings, so they can be coordinated and documented from a single model."
+    },
+    {
+      "q": "Does plumbing BIM include drainage design?",
+      "a": "We model drainage systems, including falls, fittings and connections, from the design information you provide. Design responsibility remains with the appointed engineer unless agreed otherwise."
+    },
+    {
+      "q": "Can you model below-ground drainage?",
+      "a": "Yes. We model foul and surface water drainage, chambers and connections and coordinate them with foundations, structure and external works."
+    },
+    {
+      "q": "Why are drainage falls important in BIM?",
+      "a": "Gravity drainage depends on correct gradients. Modelling falls in 3D shows whether pipes will fit within the available space before installation starts."
+    },
+    {
+      "q": "Do you produce riser diagrams and schedules?",
+      "a": "Yes. Plans, sections, riser diagrams, pipe and fitting schedules can all be generated from the plumbing model."
+    }
+  ],
+  "cta": {
+    "title": "Request a Plumbing BIM Quote",
+    "text": "Send The Lotus Roots your plumbing drawings, schematics and programme, and we will provide a scope and price. Get in touch to discuss your project.",
+    "buttons": []
+  }
+}
